@@ -1,0 +1,201 @@
+case_id,member_id,provider_id,service,procedure_code,service_date,submitted_documents,document_path,synthetic
+AUTH-2026-00001,MEM-00355,PROV-021,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00001.pdf,True
+AUTH-2026-00002,MEM-00926,PROV-016,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00002.pdf,True
+AUTH-2026-00003,MEM-00222,PROV-008,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00003.pdf,True
+AUTH-2026-00004,MEM-00752,PROV-017,Abdominal CT,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00004.pdf,True
+AUTH-2026-00005,MEM-00729,PROV-005,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00005.pdf,True
+AUTH-2026-00006,MEM-00995,PROV-019,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00006.pdf,True
+AUTH-2026-00007,MEM-00438,PROV-025,Chest CT,71250,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00007.pdf,True
+AUTH-2026-00008,MEM-00116,PROV-001,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00008.pdf,True
+AUTH-2026-00009,MEM-00083,PROV-009,Sinus CT,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00009.pdf,True
+AUTH-2026-00010,MEM-00078,PROV-026,Cervical Spine MRI,72141,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00010.pdf,True
+AUTH-2026-00011,MEM-00597,PROV-010,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00011.pdf,True
+AUTH-2026-00012,MEM-00908,PROV-014,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00012.pdf,True
+AUTH-2026-00013,MEM-00127,PROV-021,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00013.pdf,True
+AUTH-2026-00014,MEM-00633,PROV-009,Pelvic CT,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00014.pdf,True
+AUTH-2026-00015,MEM-00611,PROV-017,Brain MRI,70551,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00015.pdf,True
+AUTH-2026-00016,MEM-00956,PROV-005,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00016.pdf,True
+AUTH-2026-00017,MEM-00391,PROV-019,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00017.pdf,True
+AUTH-2026-00018,MEM-00611,PROV-023,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00018.pdf,True
+AUTH-2026-00019,MEM-00867,PROV-002,Chest CT,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00019.pdf,True
+AUTH-2026-00020,MEM-00144,PROV-004,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00020.pdf,True
+AUTH-2026-00021,MEM-00717,PROV-020,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00021.pdf,True
+AUTH-2026-00022,MEM-00370,PROV-004,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00022.pdf,True
+AUTH-2026-00023,MEM-00258,PROV-023,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00023.pdf,True
+AUTH-2026-00024,MEM-00193,PROV-012,Lumbar Spine MRI,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00024.pdf,True
+AUTH-2026-00025,MEM-00968,PROV-006,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00025.pdf,True
+AUTH-2026-00026,MEM-00153,PROV-024,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00026.pdf,True
+AUTH-2026-00027,MEM-00870,PROV-025,Shoulder MRI,73221,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00027.pdf,True
+AUTH-2026-00028,MEM-00674,PROV-026,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00028.pdf,True
+AUTH-2026-00029,MEM-00329,PROV-003,Chest CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00029.pdf,True
+AUTH-2026-00030,MEM-00119,PROV-015,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00030.pdf,True
+AUTH-2026-00031,MEM-00431,PROV-002,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00031.pdf,True
+AUTH-2026-00032,MEM-00666,PROV-012,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00032.pdf,True
+AUTH-2026-00033,MEM-00484,PROV-025,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00033.pdf,True
+AUTH-2026-00034,MEM-00673,PROV-008,Brain MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00034.pdf,True
+AUTH-2026-00035,MEM-00019,PROV-028,Pelvic CT,72192,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00035.pdf,True
+AUTH-2026-00036,MEM-00288,PROV-002,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00036.pdf,True
+AUTH-2026-00037,MEM-00436,PROV-030,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00037.pdf,True
+AUTH-2026-00038,MEM-00318,PROV-030,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00038.pdf,True
+AUTH-2026-00039,MEM-00652,PROV-008,Lumbar Spine MRI,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00039.pdf,True
+AUTH-2026-00040,MEM-00463,PROV-030,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00040.pdf,True
+AUTH-2026-00041,MEM-00328,PROV-027,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00041.pdf,True
+AUTH-2026-00042,MEM-00671,PROV-004,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00042.pdf,True
+AUTH-2026-00043,MEM-00089,PROV-006,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00043.pdf,True
+AUTH-2026-00044,MEM-00951,PROV-002,Cervical Spine MRI,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00044.pdf,True
+AUTH-2026-00045,MEM-00113,PROV-028,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00045.pdf,True
+AUTH-2026-00046,MEM-00916,PROV-028,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00046.pdf,True
+AUTH-2026-00047,MEM-00392,PROV-018,Shoulder MRI,73221,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00047.pdf,True
+AUTH-2026-00048,MEM-00043,PROV-012,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00048.pdf,True
+AUTH-2026-00049,MEM-00351,PROV-024,Cervical Spine MRI,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00049.pdf,True
+AUTH-2026-00050,MEM-00434,PROV-012,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00050.pdf,True
+AUTH-2026-00051,MEM-00580,PROV-025,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00051.pdf,True
+AUTH-2026-00052,MEM-00870,PROV-005,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00052.pdf,True
+AUTH-2026-00053,MEM-00794,PROV-001,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00053.pdf,True
+AUTH-2026-00054,MEM-00638,PROV-021,Cervical Spine MRI,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00054.pdf,True
+AUTH-2026-00055,MEM-00674,PROV-025,Lumbar Spine MRI,72148,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00055.pdf,True
+AUTH-2026-00056,MEM-00876,PROV-024,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00056.pdf,True
+AUTH-2026-00057,MEM-00129,PROV-017,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00057.pdf,True
+AUTH-2026-00058,MEM-00818,PROV-016,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00058.pdf,True
+AUTH-2026-00059,MEM-00169,PROV-003,Lumbar Spine MRI,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00059.pdf,True
+AUTH-2026-00060,MEM-00413,PROV-023,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00060.pdf,True
+AUTH-2026-00061,MEM-00540,PROV-024,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00061.pdf,True
+AUTH-2026-00062,MEM-00681,PROV-017,Brain MRI,70551,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00062.pdf,True
+AUTH-2026-00063,MEM-00784,PROV-003,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00063.pdf,True
+AUTH-2026-00064,MEM-00667,PROV-014,Sinus CT,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00064.pdf,True
+AUTH-2026-00065,MEM-00421,PROV-009,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00065.pdf,True
+AUTH-2026-00066,MEM-00947,PROV-013,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00066.pdf,True
+AUTH-2026-00067,MEM-00380,PROV-009,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00067.pdf,True
+AUTH-2026-00068,MEM-00119,PROV-007,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00068.pdf,True
+AUTH-2026-00069,MEM-00922,PROV-005,Knee MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00069.pdf,True
+AUTH-2026-00070,MEM-00314,PROV-015,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00070.pdf,True
+AUTH-2026-00071,MEM-00482,PROV-004,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00071.pdf,True
+AUTH-2026-00072,MEM-00429,PROV-015,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00072.pdf,True
+AUTH-2026-00073,MEM-00866,PROV-009,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00073.pdf,True
+AUTH-2026-00074,MEM-00110,PROV-026,Brain MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00074.pdf,True
+AUTH-2026-00075,MEM-00078,PROV-027,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00075.pdf,True
+AUTH-2026-00076,MEM-00175,PROV-003,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00076.pdf,True
+AUTH-2026-00077,MEM-00427,PROV-017,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00077.pdf,True
+AUTH-2026-00078,MEM-00589,PROV-009,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00078.pdf,True
+AUTH-2026-00079,MEM-00034,PROV-028,Knee MRI,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00079.pdf,True
+AUTH-2026-00080,MEM-00463,PROV-015,Abdominal CT,74150,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00080.pdf,True
+AUTH-2026-00081,MEM-00951,PROV-026,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00081.pdf,True
+AUTH-2026-00082,MEM-00148,PROV-002,Knee MRI,73721,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00082.pdf,True
+AUTH-2026-00083,MEM-00251,PROV-007,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00083.pdf,True
+AUTH-2026-00084,MEM-00445,PROV-019,Chest CT,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00084.pdf,True
+AUTH-2026-00085,MEM-00486,PROV-001,Sinus CT,70486,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00085.pdf,True
+AUTH-2026-00086,MEM-00233,PROV-029,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00086.pdf,True
+AUTH-2026-00087,MEM-00957,PROV-003,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00087.pdf,True
+AUTH-2026-00088,MEM-00248,PROV-002,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00088.pdf,True
+AUTH-2026-00089,MEM-00060,PROV-030,Abdominal CT,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00089.pdf,True
+AUTH-2026-00090,MEM-00827,PROV-016,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00090.pdf,True
+AUTH-2026-00091,MEM-00455,PROV-022,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00091.pdf,True
+AUTH-2026-00092,MEM-00202,PROV-007,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00092.pdf,True
+AUTH-2026-00093,MEM-00557,PROV-009,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00093.pdf,True
+AUTH-2026-00094,MEM-00176,PROV-020,Abdominal CT,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00094.pdf,True
+AUTH-2026-00095,MEM-00434,PROV-016,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00095.pdf,True
+AUTH-2026-00096,MEM-00647,PROV-016,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00096.pdf,True
+AUTH-2026-00097,MEM-00107,PROV-013,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00097.pdf,True
+AUTH-2026-00098,MEM-00818,PROV-007,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00098.pdf,True
+AUTH-2026-00099,MEM-00295,PROV-026,Pelvic CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00099.pdf,True
+AUTH-2026-00100,MEM-00749,PROV-016,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00100.pdf,True
+AUTH-2026-00101,MEM-00924,PROV-016,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00101.pdf,True
+AUTH-2026-00102,MEM-00665,PROV-013,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00102.pdf,True
+AUTH-2026-00103,MEM-00319,PROV-001,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00103.pdf,True
+AUTH-2026-00104,MEM-00701,PROV-001,Head CT,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00104.pdf,True
+AUTH-2026-00105,MEM-00094,PROV-017,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00105.pdf,True
+AUTH-2026-00106,MEM-00908,PROV-019,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00106.pdf,True
+AUTH-2026-00107,MEM-00188,PROV-008,Cervical Spine MRI,72141,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00107.pdf,True
+AUTH-2026-00108,MEM-00515,PROV-018,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00108.pdf,True
+AUTH-2026-00109,MEM-00905,PROV-019,Lumbar Spine MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00109.pdf,True
+AUTH-2026-00110,MEM-00721,PROV-006,Chest CT,71250,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00110.pdf,True
+AUTH-2026-00111,MEM-00695,PROV-011,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00111.pdf,True
+AUTH-2026-00112,MEM-00694,PROV-023,Head CT,70450,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00112.pdf,True
+AUTH-2026-00113,MEM-00260,PROV-019,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00113.pdf,True
+AUTH-2026-00114,MEM-00992,PROV-018,Cervical Spine MRI,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00114.pdf,True
+AUTH-2026-00115,MEM-00317,PROV-002,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00115.pdf,True
+AUTH-2026-00116,MEM-00068,PROV-008,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00116.pdf,True
+AUTH-2026-00117,MEM-00262,PROV-017,Sinus CT,70486,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00117.pdf,True
+AUTH-2026-00118,MEM-00019,PROV-011,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00118.pdf,True
+AUTH-2026-00119,MEM-00238,PROV-011,Sinus CT,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00119.pdf,True
+AUTH-2026-00120,MEM-00634,PROV-001,Knee MRI,73721,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00120.pdf,True
+AUTH-2026-00121,MEM-00688,PROV-023,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00121.pdf,True
+AUTH-2026-00122,MEM-00916,PROV-028,Knee MRI,73721,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00122.pdf,True
+AUTH-2026-00123,MEM-00742,PROV-003,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00123.pdf,True
+AUTH-2026-00124,MEM-00838,PROV-019,Head CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00124.pdf,True
+AUTH-2026-00125,MEM-00685,PROV-011,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00125.pdf,True
+AUTH-2026-00126,MEM-00186,PROV-024,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00126.pdf,True
+AUTH-2026-00127,MEM-00935,PROV-021,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00127.pdf,True
+AUTH-2026-00128,MEM-00317,PROV-023,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00128.pdf,True
+AUTH-2026-00129,MEM-00819,PROV-008,Pelvic CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00129.pdf,True
+AUTH-2026-00130,MEM-00317,PROV-010,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00130.pdf,True
+AUTH-2026-00131,MEM-00154,PROV-006,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00131.pdf,True
+AUTH-2026-00132,MEM-00834,PROV-028,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00132.pdf,True
+AUTH-2026-00133,MEM-00064,PROV-006,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00133.pdf,True
+AUTH-2026-00134,MEM-00380,PROV-021,Sinus CT,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00134.pdf,True
+AUTH-2026-00135,MEM-00208,PROV-005,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00135.pdf,True
+AUTH-2026-00136,MEM-00884,PROV-003,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00136.pdf,True
+AUTH-2026-00137,MEM-00416,PROV-006,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00137.pdf,True
+AUTH-2026-00138,MEM-00674,PROV-015,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00138.pdf,True
+AUTH-2026-00139,MEM-00315,PROV-008,Lumbar Spine MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00139.pdf,True
+AUTH-2026-00140,MEM-00704,PROV-026,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00140.pdf,True
+AUTH-2026-00141,MEM-00856,PROV-001,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00141.pdf,True
+AUTH-2026-00142,MEM-00459,PROV-024,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00142.pdf,True
+AUTH-2026-00143,MEM-00314,PROV-029,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00143.pdf,True
+AUTH-2026-00144,MEM-00579,PROV-012,Chest CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00144.pdf,True
+AUTH-2026-00145,MEM-00748,PROV-027,Pelvic CT,72192,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00145.pdf,True
+AUTH-2026-00146,MEM-00932,PROV-028,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00146.pdf,True
+AUTH-2026-00147,MEM-00765,PROV-006,Sinus CT,70486,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00147.pdf,True
+AUTH-2026-00148,MEM-00116,PROV-026,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00148.pdf,True
+AUTH-2026-00149,MEM-00354,PROV-011,Lumbar Spine MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00149.pdf,True
+AUTH-2026-00150,MEM-00208,PROV-011,Shoulder MRI,73221,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00150.pdf,True
+AUTH-2026-00151,MEM-00448,PROV-006,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00151.pdf,True
+AUTH-2026-00152,MEM-00644,PROV-011,Brain MRI,70551,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00152.pdf,True
+AUTH-2026-00153,MEM-00929,PROV-023,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00153.pdf,True
+AUTH-2026-00154,MEM-00510,PROV-020,Lumbar Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00154.pdf,True
+AUTH-2026-00155,MEM-00307,PROV-004,Chest CT,71250,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00155.pdf,True
+AUTH-2026-00156,MEM-00242,PROV-007,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00156.pdf,True
+AUTH-2026-00157,MEM-00823,PROV-022,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00157.pdf,True
+AUTH-2026-00158,MEM-00589,PROV-008,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00158.pdf,True
+AUTH-2026-00159,MEM-00058,PROV-019,Brain MRI,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00159.pdf,True
+AUTH-2026-00160,MEM-00943,PROV-002,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00160.pdf,True
+AUTH-2026-00161,MEM-00004,PROV-014,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00161.pdf,True
+AUTH-2026-00162,MEM-00354,PROV-007,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00162.pdf,True
+AUTH-2026-00163,MEM-00057,PROV-007,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00163.pdf,True
+AUTH-2026-00164,MEM-00752,PROV-003,Knee MRI,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00164.pdf,True
+AUTH-2026-00165,MEM-00223,PROV-026,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00165.pdf,True
+AUTH-2026-00166,MEM-00553,PROV-016,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00166.pdf,True
+AUTH-2026-00167,MEM-00111,PROV-006,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00167.pdf,True
+AUTH-2026-00168,MEM-00749,PROV-012,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00168.pdf,True
+AUTH-2026-00169,MEM-00526,PROV-009,Knee MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00169.pdf,True
+AUTH-2026-00170,MEM-00875,PROV-008,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00170.pdf,True
+AUTH-2026-00171,MEM-00663,PROV-002,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00171.pdf,True
+AUTH-2026-00172,MEM-00893,PROV-003,Knee MRI,73721,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00172.pdf,True
+AUTH-2026-00173,MEM-00802,PROV-025,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00173.pdf,True
+AUTH-2026-00174,MEM-00270,PROV-002,Sinus CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00174.pdf,True
+AUTH-2026-00175,MEM-00973,PROV-018,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00175.pdf,True
+AUTH-2026-00176,MEM-00672,PROV-029,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00176.pdf,True
+AUTH-2026-00177,MEM-00559,PROV-003,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00177.pdf,True
+AUTH-2026-00178,MEM-00064,PROV-017,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00178.pdf,True
+AUTH-2026-00179,MEM-00609,PROV-004,Sinus CT,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00179.pdf,True
+AUTH-2026-00180,MEM-00317,PROV-007,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00180.pdf,True
+AUTH-2026-00181,MEM-00153,PROV-002,Cervical Spine MRI,72141,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00181.pdf,True
+AUTH-2026-00182,MEM-00096,PROV-007,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00182.pdf,True
+AUTH-2026-00183,MEM-00486,PROV-011,Knee MRI,73721,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00183.pdf,True
+AUTH-2026-00184,MEM-00107,PROV-018,Brain MRI,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00184.pdf,True
+AUTH-2026-00185,MEM-00649,PROV-017,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00185.pdf,True
+AUTH-2026-00186,MEM-00013,PROV-026,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00186.pdf,True
+AUTH-2026-00187,MEM-00689,PROV-004,Sinus CT,70486,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00187.pdf,True
+AUTH-2026-00188,MEM-00290,PROV-005,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00188.pdf,True
+AUTH-2026-00189,MEM-00690,PROV-030,Sinus CT,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00189.pdf,True
+AUTH-2026-00190,MEM-00205,PROV-028,Brain MRI,70551,2026-11-28,"[""provider_order"", ""clinical_notes"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00190.pdf,True
+AUTH-2026-00191,MEM-00412,PROV-029,Pelvic CT,72192,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00191.pdf,True
+AUTH-2026-00192,MEM-00313,PROV-021,Chest CT,71250,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00192.pdf,True
+AUTH-2026-00193,MEM-00889,PROV-002,Abdominal CT,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00193.pdf,True
+AUTH-2026-00194,MEM-00333,PROV-005,Knee MRI,74150,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00194.pdf,True
+AUTH-2026-00195,MEM-00787,PROV-013,Sinus CT,70486,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00195.pdf,True
+AUTH-2026-00196,MEM-00815,PROV-008,Head CT,70450,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00196.pdf,True
+AUTH-2026-00197,MEM-00884,PROV-030,Lumbar Spine MRI,72148,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation""]",data/cases/documents/AUTH-2026-00197.pdf,True
+AUTH-2026-00198,MEM-00746,PROV-001,Shoulder MRI,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00198.pdf,True
+AUTH-2026-00199,MEM-00971,PROV-010,Head CT,73221,2026-11-28,"[""provider_order"", ""clinical_notes"", ""diagnosis_documentation"", ""imaging_justification""]",data/cases/documents/AUTH-2026-00199.pdf,True
+AUTH-2026-00200,MEM-00943,PROV-028,Shoulder MRI,73221,2026-11-28,"[""clinical_notes"", ""diagnosis_documentation"", ""prior_treatment_summary""]",data/cases/documents/AUTH-2026-00200.pdf,True

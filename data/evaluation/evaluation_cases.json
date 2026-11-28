@@ -1,0 +1,492 @@
+[
+  {
+    "case_id": "AUTH-2026-00071",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00041",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00096",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00141",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00101",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00086",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00131",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "MRI-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00026",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00061",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00196",
+    "scenario": "DOCUMENTATION_COMPLETE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+  },
+  {
+    "case_id": "AUTH-2026-00067",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "imaging_justification"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00132",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "prior_treatment_summary"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00157",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "CT-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "diagnosis_documentation"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00167",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "prior_treatment_summary"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00117",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "CT-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00017",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "imaging_justification"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00162",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "prior_treatment_summary"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00052",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-004",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "clinical_notes"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00022",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "clinical_notes"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00047",
+    "scenario": "MISSING_DOCUMENTATION",
+    "expected_policy_id": "MRI-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00163",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00128",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00043",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00168",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00008",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "CT-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00058",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-004",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00063",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00183",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00018",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00038",
+    "scenario": "INACTIVE_COVERAGE",
+    "expected_policy_id": "MRI-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00014",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00149",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "MRI-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00019",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00119",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00064",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-005",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00089",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-003",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00184",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "MRI-002",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00194",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "MRI-003",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00129",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00104",
+    "scenario": "PROCEDURE_MISMATCH",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "ACTIVE",
+    "expected_missing_documents": [],
+    "expected_procedure_mismatch": true,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00040",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-001",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "imaging_justification"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00010",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "MRI-004",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00080",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00120",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "MRI-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00160",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "clinical_notes"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00145",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-004",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00060",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "MRI-001",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "prior_treatment_summary"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00155",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-002",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "provider_order"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00115",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "MRI-005",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "prior_treatment_summary"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  },
+  {
+    "case_id": "AUTH-2026-00170",
+    "scenario": "MULTIPLE_ISSUES",
+    "expected_policy_id": "CT-003",
+    "expected_eligibility": "INACTIVE",
+    "expected_missing_documents": [
+      "diagnosis_documentation"
+    ],
+    "expected_procedure_mismatch": false,
+    "expected_review_status": "REQUIRES_ATTENTION"
+  }
+]

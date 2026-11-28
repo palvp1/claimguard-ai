@@ -1,0 +1,76 @@
+[
+  {
+    "authorization": {
+      "case_id": "AUTH-2026-00001",
+      "member_id": "MEM-00355",
+      "provider_id": "PROV-021",
+      "service": "Chest CT",
+      "procedure_code": "71250",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ]
+    },
+    "source_file": "AUTH-2026-00001.pdf",
+    "page_count": 1,
+    "extraction_method": "LLM_STRUCTURED_OUTPUT",
+    "model_used": "gpt-4.1-mini-2025-04-14",
+    "processing_time_seconds": 3.126,
+    "missing_fields": [],
+    "input_tokens": 579,
+    "output_tokens": 70,
+    "warnings": []
+  },
+  {
+    "authorization": {
+      "case_id": "AUTH-2026-00002",
+      "member_id": "MEM-00926",
+      "provider_id": "PROV-016",
+      "service": "Lumbar Spine MRI",
+      "procedure_code": "72148",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "diagnosis_documentation",
+        "prior_treatment_summary"
+      ]
+    },
+    "source_file": "AUTH-2026-00002.pdf",
+    "page_count": 1,
+    "extraction_method": "LLM_STRUCTURED_OUTPUT",
+    "model_used": "gpt-4.1-mini-2025-04-14",
+    "processing_time_seconds": 2.031,
+    "missing_fields": [],
+    "input_tokens": 577,
+    "output_tokens": 68,
+    "warnings": []
+  },
+  {
+    "authorization": {
+      "case_id": "AUTH-2026-00004",
+      "member_id": "MEM-00752",
+      "provider_id": "PROV-017",
+      "service": "Abdominal CT",
+      "procedure_code": "70551",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ]
+    },
+    "source_file": "AUTH-2026-00004.pdf",
+    "page_count": 1,
+    "extraction_method": "LLM_STRUCTURED_OUTPUT",
+    "model_used": "gpt-4.1-mini-2025-04-14",
+    "processing_time_seconds": 1.614,
+    "missing_fields": [],
+    "input_tokens": 580,
+    "output_tokens": 71,
+    "warnings": []
+  }
+]

@@ -1,0 +1,1486 @@
+[
+  {
+    "run_id": "62661b6f-7daf-44a9-820d-7f551ddad32a",
+    "file_path": "C:\\Users\\madin\\claimguard-ai\\data\\cases\\documents\\AUTH-2026-00001.pdf",
+    "input_type": "PDF",
+    "authorization": {
+      "case_id": "AUTH-2026-00001",
+      "member_id": "MEM-00355",
+      "provider_id": "PROV-021",
+      "service": "Chest CT",
+      "procedure_code": "71250",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ]
+    },
+    "extraction": {
+      "authorization": {
+        "case_id": "AUTH-2026-00001",
+        "member_id": "MEM-00355",
+        "provider_id": "PROV-021",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "source_file": "AUTH-2026-00001.pdf",
+      "page_count": 1,
+      "extraction_method": "LLM_STRUCTURED_OUTPUT",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "processing_time_seconds": 5.214,
+      "missing_fields": [],
+      "input_tokens": 579,
+      "output_tokens": 70,
+      "warnings": []
+    },
+    "eligibility": {
+      "member_id": "MEM-00355",
+      "status": "ACTIVE",
+      "eligible": true,
+      "plan_type": "Demo EPO",
+      "coverage_start": "2025-11-28",
+      "coverage_end": "2027-05-27",
+      "reason": "Active coverage verified for service date.",
+      "source": "insurance.db:members"
+    },
+    "policy": {
+      "status": "RESOLVED",
+      "policy_id": "CT-002",
+      "service": "Chest CT",
+      "submitted_procedure_code": "71250",
+      "expected_procedure_code": "71250",
+      "procedure_mismatch": false,
+      "required_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ],
+      "evidence": [
+        {
+          "rank": 1,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "source": "CT-002.txt",
+          "distance": 0.5488,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        {
+          "rank": 2,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "source": "CT-002.txt",
+          "distance": 0.5736,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        {
+          "rank": 3,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "source": "CT-002.txt",
+          "distance": 0.623,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        {
+          "rank": 4,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 1: PURPOSE",
+          "source": "CT-002.txt",
+          "distance": 0.6818,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Chest CT."
+        },
+        {
+          "rank": 5,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "source": "CT-002.txt",
+          "distance": 0.694,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        {
+          "rank": 6,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "source": "CT-002.txt",
+          "distance": 0.8844,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      ],
+      "reason": "Policy resolved using requested service and verified policy catalog."
+    },
+    "compliance": {
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "documentation_completeness": 100.0,
+      "required_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "submitted_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "missing_documents": [],
+      "missing_fields": [],
+      "findings": [],
+      "finding_count": 0,
+      "human_review_required": true,
+      "disclaimer": "Administrative documentation review only. Not a coverage or medical necessity decision."
+    },
+    "review": {
+      "executive_summary": "The authorization request for a Chest CT (procedure code 71250) on 2026-11-28 for member MEM-00355 has been reviewed. The member's eligibility is active and verified for the service date. All required documentation has been submitted as per policy CT-002. No discrepancies or missing documents were identified. The case is ready for human review as AI is not authorized to make approval decisions.",
+      "key_findings": [
+        "Member MEM-00355 has active and verified coverage on the service date (2026-11-28).",
+        "All required documents (provider order, clinical notes, diagnosis documentation, imaging justification) were submitted.",
+        "No missing documents or procedure code mismatches were found.",
+        "Documentation completeness does not establish medical necessity or guarantee coverage, requiring human review."
+      ],
+      "recommended_next_steps": [
+        "Human reviewer should assess the medical necessity and coverage eligibility based on submitted documentation.",
+        "Verify that the clinical indications meet policy criteria beyond documentation completeness.",
+        "Confirm no discrepancies exist in the submitted information before final determination."
+      ],
+      "evidence_references": [
+        "ELIGIBILITY_DB",
+        "AUTHORIZATION",
+        "POLICY_1",
+        "POLICY_2",
+        "POLICY_3",
+        "POLICY_5"
+      ],
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "human_review_required": true,
+      "generation_method": "LLM",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "evidence": {
+        "ELIGIBILITY_DB": {
+          "source": "insurance.db:members",
+          "content": {
+            "member_id": "MEM-00355",
+            "status": "ACTIVE",
+            "eligible": true,
+            "plan_type": "Demo EPO",
+            "coverage_start": "2025-11-28",
+            "coverage_end": "2027-05-27",
+            "reason": "Active coverage verified for service date.",
+            "source": "insurance.db:members"
+          }
+        },
+        "AUTHORIZATION": {
+          "source": "authorization_document",
+          "content": {
+            "case_id": "AUTH-2026-00001",
+            "member_id": "MEM-00355",
+            "provider_id": "PROV-021",
+            "service": "Chest CT",
+            "procedure_code": "71250",
+            "service_date": "2026-11-28",
+            "submitted_documents": [
+              "provider_order",
+              "clinical_notes",
+              "diagnosis_documentation",
+              "imaging_justification"
+            ]
+          }
+        },
+        "POLICY_1": {
+          "source": "CT-002.txt",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        "POLICY_2": {
+          "source": "CT-002.txt",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        "POLICY_3": {
+          "source": "CT-002.txt",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        "POLICY_4": {
+          "source": "CT-002.txt",
+          "section": "SECTION 1: PURPOSE",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Chest CT."
+        },
+        "POLICY_5": {
+          "source": "CT-002.txt",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        "POLICY_6": {
+          "source": "CT-002.txt",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      },
+      "input_tokens": 1244,
+      "output_tokens": 239
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-11-28T19:00:01.193217+00:00",
+        "agent": "document_intelligence",
+        "status": "SUCCESS",
+        "message": "Authorization fields extracted and validated."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:01.200180+00:00",
+        "agent": "eligibility_verification",
+        "status": "SUCCESS",
+        "message": "ACTIVE"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:03.132165+00:00",
+        "agent": "policy_retrieval",
+        "status": "SUCCESS",
+        "message": "Policy status: RESOLVED; Policy ID: CT-002"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:03.136155+00:00",
+        "agent": "compliance_validation",
+        "status": "SUCCESS",
+        "message": "0 findings identified."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:03.138208+00:00",
+        "agent": "conditional_router",
+        "status": "ROUTED",
+        "message": "Documentation checks complete."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:06.942188+00:00",
+        "agent": "review_synthesis",
+        "status": "SUCCESS",
+        "message": "LLM"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:06.944197+00:00",
+        "agent": "human_review_handoff",
+        "status": "PENDING",
+        "message": "No autonomous coverage decision made."
+      }
+    ],
+    "workflow_status": "AWAITING_HUMAN_REVIEW",
+    "error": null,
+    "processing_time_seconds": 11.01
+  },
+  {
+    "run_id": "95b5976a-8ced-4d4d-b5e0-121c114be550",
+    "file_path": "C:\\Users\\madin\\claimguard-ai\\data\\cases\\documents\\AUTH-2026-00002.pdf",
+    "input_type": "PDF",
+    "authorization": {
+      "case_id": "AUTH-2026-00002",
+      "member_id": "MEM-00926",
+      "provider_id": "PROV-016",
+      "service": "Lumbar Spine MRI",
+      "procedure_code": "72148",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "diagnosis_documentation",
+        "prior_treatment_summary"
+      ]
+    },
+    "extraction": {
+      "authorization": {
+        "case_id": "AUTH-2026-00002",
+        "member_id": "MEM-00926",
+        "provider_id": "PROV-016",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "source_file": "AUTH-2026-00002.pdf",
+      "page_count": 1,
+      "extraction_method": "LLM_STRUCTURED_OUTPUT",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "processing_time_seconds": 2.126,
+      "missing_fields": [],
+      "input_tokens": 577,
+      "output_tokens": 68,
+      "warnings": []
+    },
+    "eligibility": {
+      "member_id": "MEM-00926",
+      "status": "ACTIVE",
+      "eligible": true,
+      "plan_type": "Demo EPO",
+      "coverage_start": "2025-11-28",
+      "coverage_end": "2027-05-27",
+      "reason": "Active coverage verified for service date.",
+      "source": "insurance.db:members"
+    },
+    "policy": {
+      "status": "RESOLVED",
+      "policy_id": "MRI-001",
+      "service": "Lumbar Spine MRI",
+      "submitted_procedure_code": "72148",
+      "expected_procedure_code": "72148",
+      "procedure_mismatch": false,
+      "required_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "prior_treatment_summary"
+      ],
+      "evidence": [
+        {
+          "rank": 1,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "source": "MRI-001.txt",
+          "distance": 0.5491,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        {
+          "rank": 2,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "source": "MRI-001.txt",
+          "distance": 0.5559,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        {
+          "rank": 3,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "source": "MRI-001.txt",
+          "distance": 0.5786,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+        },
+        {
+          "rank": 4,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "source": "MRI-001.txt",
+          "distance": 0.6328,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        {
+          "rank": 5,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 1: PURPOSE",
+          "source": "MRI-001.txt",
+          "distance": 0.6579,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Lumbar Spine MRI."
+        },
+        {
+          "rank": 6,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "source": "MRI-001.txt",
+          "distance": 0.8362,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      ],
+      "reason": "Policy resolved using requested service and verified policy catalog."
+    },
+    "compliance": {
+      "review_status": "REQUIRES_ATTENTION",
+      "documentation_completeness": 75.0,
+      "required_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "prior_treatment_summary",
+        "provider_order"
+      ],
+      "submitted_documents": [
+        "diagnosis_documentation",
+        "prior_treatment_summary",
+        "provider_order"
+      ],
+      "missing_documents": [
+        "clinical_notes"
+      ],
+      "missing_fields": [],
+      "findings": [
+        {
+          "type": "MISSING_DOCUMENTATION",
+          "severity": "MEDIUM",
+          "description": "Required document missing: clinical_notes",
+          "source": "MRI-001",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS"
+        }
+      ],
+      "finding_count": 1,
+      "human_review_required": true,
+      "disclaimer": "Administrative documentation review only. Not a coverage or medical necessity decision."
+    },
+    "review": {
+      "executive_summary": "Administrative review completed. Human verification is required.",
+      "key_findings": [
+        "Required document missing: clinical_notes"
+      ],
+      "recommended_next_steps": [
+        "Review verified findings.",
+        "Obtain missing documentation where applicable.",
+        "Route to a human reviewer."
+      ],
+      "evidence_references": [
+        "ELIGIBILITY_DB",
+        "AUTHORIZATION",
+        "POLICY_1",
+        "POLICY_2",
+        "POLICY_3",
+        "POLICY_4",
+        "POLICY_5",
+        "POLICY_6"
+      ],
+      "review_status": "REQUIRES_ATTENTION",
+      "human_review_required": true,
+      "generation_method": "DETERMINISTIC_FALLBACK",
+      "model_used": null,
+      "evidence": {
+        "ELIGIBILITY_DB": {
+          "source": "insurance.db:members",
+          "content": {
+            "member_id": "MEM-00926",
+            "status": "ACTIVE",
+            "eligible": true,
+            "plan_type": "Demo EPO",
+            "coverage_start": "2025-11-28",
+            "coverage_end": "2027-05-27",
+            "reason": "Active coverage verified for service date.",
+            "source": "insurance.db:members"
+          }
+        },
+        "AUTHORIZATION": {
+          "source": "authorization_document",
+          "content": {
+            "case_id": "AUTH-2026-00002",
+            "member_id": "MEM-00926",
+            "provider_id": "PROV-016",
+            "service": "Lumbar Spine MRI",
+            "procedure_code": "72148",
+            "service_date": "2026-11-28",
+            "submitted_documents": [
+              "provider_order",
+              "diagnosis_documentation",
+              "prior_treatment_summary"
+            ]
+          }
+        },
+        "POLICY_1": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        "POLICY_2": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        "POLICY_3": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+        },
+        "POLICY_4": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        "POLICY_5": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 1: PURPOSE",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Lumbar Spine MRI."
+        },
+        "POLICY_6": {
+          "source": "MRI-001.txt",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "warning": "ValueError"
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-11-28T19:00:09.093142+00:00",
+        "agent": "document_intelligence",
+        "status": "SUCCESS",
+        "message": "Authorization fields extracted and validated."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:09.099129+00:00",
+        "agent": "eligibility_verification",
+        "status": "SUCCESS",
+        "message": "ACTIVE"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:09.716274+00:00",
+        "agent": "policy_retrieval",
+        "status": "SUCCESS",
+        "message": "Policy status: RESOLVED; Policy ID: MRI-001"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:09.718332+00:00",
+        "agent": "compliance_validation",
+        "status": "SUCCESS",
+        "message": "1 findings identified."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:09.720349+00:00",
+        "agent": "conditional_router",
+        "status": "ROUTED",
+        "message": "Authorization requires attention."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:13.289933+00:00",
+        "agent": "review_synthesis",
+        "status": "SUCCESS",
+        "message": "DETERMINISTIC_FALLBACK"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:13.291937+00:00",
+        "agent": "human_review_handoff",
+        "status": "PENDING",
+        "message": "No autonomous coverage decision made."
+      }
+    ],
+    "workflow_status": "AWAITING_HUMAN_REVIEW",
+    "error": null,
+    "processing_time_seconds": 6.329
+  },
+  {
+    "run_id": "d229d5ce-6bca-45a9-81f7-00a1a5100202",
+    "file_path": "C:\\Users\\madin\\claimguard-ai\\data\\cases\\documents\\AUTH-2026-00003.pdf",
+    "input_type": "PDF",
+    "authorization": {
+      "case_id": "AUTH-2026-00003",
+      "member_id": "MEM-00222",
+      "provider_id": "PROV-008",
+      "service": "Chest CT",
+      "procedure_code": "71250",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ]
+    },
+    "extraction": {
+      "authorization": {
+        "case_id": "AUTH-2026-00003",
+        "member_id": "MEM-00222",
+        "provider_id": "PROV-008",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "source_file": "AUTH-2026-00003.pdf",
+      "page_count": 1,
+      "extraction_method": "LLM_STRUCTURED_OUTPUT",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "processing_time_seconds": 1.813,
+      "missing_fields": [],
+      "input_tokens": 579,
+      "output_tokens": 70,
+      "warnings": []
+    },
+    "eligibility": {
+      "member_id": "MEM-00222",
+      "status": "INACTIVE",
+      "eligible": false,
+      "plan_type": "Demo HMO",
+      "coverage_start": "2025-11-28",
+      "coverage_end": "2026-10-29",
+      "reason": "Active coverage could not be confirmed for the requested service date.",
+      "source": "insurance.db:members"
+    },
+    "policy": {
+      "status": "RESOLVED",
+      "policy_id": "CT-002",
+      "service": "Chest CT",
+      "submitted_procedure_code": "71250",
+      "expected_procedure_code": "71250",
+      "procedure_mismatch": false,
+      "required_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ],
+      "evidence": [
+        {
+          "rank": 1,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "source": "CT-002.txt",
+          "distance": 0.5488,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        {
+          "rank": 2,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "source": "CT-002.txt",
+          "distance": 0.5736,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        {
+          "rank": 3,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "source": "CT-002.txt",
+          "distance": 0.623,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        {
+          "rank": 4,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 1: PURPOSE",
+          "source": "CT-002.txt",
+          "distance": 0.6818,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Chest CT."
+        },
+        {
+          "rank": 5,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "source": "CT-002.txt",
+          "distance": 0.694,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        {
+          "rank": 6,
+          "policy_id": "CT-002",
+          "service": "Chest CT",
+          "procedure_code": "71250",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "source": "CT-002.txt",
+          "distance": 0.8844,
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      ],
+      "reason": "Policy resolved using requested service and verified policy catalog."
+    },
+    "compliance": {
+      "review_status": "REQUIRES_ATTENTION",
+      "documentation_completeness": 100.0,
+      "required_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "submitted_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "missing_documents": [],
+      "missing_fields": [],
+      "findings": [
+        {
+          "type": "ELIGIBILITY_ISSUE",
+          "severity": "HIGH",
+          "description": "Active coverage could not be confirmed for the requested service date.",
+          "source": "insurance.db:members"
+        }
+      ],
+      "finding_count": 1,
+      "human_review_required": true,
+      "disclaimer": "Administrative documentation review only. Not a coverage or medical necessity decision."
+    },
+    "review": {
+      "executive_summary": "Administrative review completed. Human verification is required.",
+      "key_findings": [
+        "Active coverage could not be confirmed for the requested service date."
+      ],
+      "recommended_next_steps": [
+        "Review verified findings.",
+        "Obtain missing documentation where applicable.",
+        "Route to a human reviewer."
+      ],
+      "evidence_references": [
+        "ELIGIBILITY_DB",
+        "AUTHORIZATION",
+        "POLICY_1",
+        "POLICY_2",
+        "POLICY_3",
+        "POLICY_4",
+        "POLICY_5",
+        "POLICY_6"
+      ],
+      "review_status": "REQUIRES_ATTENTION",
+      "human_review_required": true,
+      "generation_method": "DETERMINISTIC_FALLBACK",
+      "model_used": null,
+      "evidence": {
+        "ELIGIBILITY_DB": {
+          "source": "insurance.db:members",
+          "content": {
+            "member_id": "MEM-00222",
+            "status": "INACTIVE",
+            "eligible": false,
+            "plan_type": "Demo HMO",
+            "coverage_start": "2025-11-28",
+            "coverage_end": "2026-10-29",
+            "reason": "Active coverage could not be confirmed for the requested service date.",
+            "source": "insurance.db:members"
+          }
+        },
+        "AUTHORIZATION": {
+          "source": "authorization_document",
+          "content": {
+            "case_id": "AUTH-2026-00003",
+            "member_id": "MEM-00222",
+            "provider_id": "PROV-008",
+            "service": "Chest CT",
+            "procedure_code": "71250",
+            "service_date": "2026-11-28",
+            "submitted_documents": [
+              "provider_order",
+              "clinical_notes",
+              "diagnosis_documentation",
+              "imaging_justification"
+            ]
+          }
+        },
+        "POLICY_1": {
+          "source": "CT-002.txt",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        "POLICY_2": {
+          "source": "CT-002.txt",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        "POLICY_3": {
+          "source": "CT-002.txt",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        "POLICY_4": {
+          "source": "CT-002.txt",
+          "section": "SECTION 1: PURPOSE",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Chest CT."
+        },
+        "POLICY_5": {
+          "source": "CT-002.txt",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        "POLICY_6": {
+          "source": "CT-002.txt",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "warning": "ValueError"
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-11-28T19:00:15.127597+00:00",
+        "agent": "document_intelligence",
+        "status": "SUCCESS",
+        "message": "Authorization fields extracted and validated."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:15.135467+00:00",
+        "agent": "eligibility_verification",
+        "status": "SUCCESS",
+        "message": "INACTIVE"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:15.554130+00:00",
+        "agent": "policy_retrieval",
+        "status": "SUCCESS",
+        "message": "Policy status: RESOLVED; Policy ID: CT-002"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:15.556068+00:00",
+        "agent": "compliance_validation",
+        "status": "SUCCESS",
+        "message": "1 findings identified."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:15.558068+00:00",
+        "agent": "conditional_router",
+        "status": "ROUTED",
+        "message": "Authorization requires attention."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:18.921180+00:00",
+        "agent": "review_synthesis",
+        "status": "SUCCESS",
+        "message": "DETERMINISTIC_FALLBACK"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:18.923207+00:00",
+        "agent": "human_review_handoff",
+        "status": "PENDING",
+        "message": "No autonomous coverage decision made."
+      }
+    ],
+    "workflow_status": "AWAITING_HUMAN_REVIEW",
+    "error": null,
+    "processing_time_seconds": 5.614
+  },
+  {
+    "run_id": "e6c6804d-8835-408d-bfd1-acf57bd1e151",
+    "file_path": "C:\\Users\\madin\\claimguard-ai\\data\\cases\\documents\\AUTH-2026-00004.pdf",
+    "input_type": "PDF",
+    "authorization": {
+      "case_id": "AUTH-2026-00004",
+      "member_id": "MEM-00752",
+      "provider_id": "PROV-017",
+      "service": "Abdominal CT",
+      "procedure_code": "70551",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ]
+    },
+    "extraction": {
+      "authorization": {
+        "case_id": "AUTH-2026-00004",
+        "member_id": "MEM-00752",
+        "provider_id": "PROV-017",
+        "service": "Abdominal CT",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "source_file": "AUTH-2026-00004.pdf",
+      "page_count": 1,
+      "extraction_method": "LLM_STRUCTURED_OUTPUT",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "processing_time_seconds": 1.407,
+      "missing_fields": [],
+      "input_tokens": 580,
+      "output_tokens": 71,
+      "warnings": []
+    },
+    "eligibility": {
+      "member_id": "MEM-00752",
+      "status": "ACTIVE",
+      "eligible": true,
+      "plan_type": "Demo EPO",
+      "coverage_start": "2025-11-28",
+      "coverage_end": "2027-05-27",
+      "reason": "Active coverage verified for service date.",
+      "source": "insurance.db:members"
+    },
+    "policy": {
+      "status": "RESOLVED",
+      "policy_id": "CT-003",
+      "service": "Abdominal CT",
+      "submitted_procedure_code": "70551",
+      "expected_procedure_code": "74150",
+      "procedure_mismatch": true,
+      "required_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification"
+      ],
+      "evidence": [
+        {
+          "rank": 1,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "source": "CT-003.txt",
+          "distance": 0.5632,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        {
+          "rank": 2,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "source": "CT-003.txt",
+          "distance": 0.6003,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        {
+          "rank": 3,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "source": "CT-003.txt",
+          "distance": 0.6277,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        {
+          "rank": 4,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "SECTION 1: PURPOSE",
+          "source": "CT-003.txt",
+          "distance": 0.7076,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Abdominal CT."
+        },
+        {
+          "rank": 5,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "source": "CT-003.txt",
+          "distance": 0.7118,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        {
+          "rank": 6,
+          "policy_id": "CT-003",
+          "service": "Abdominal CT",
+          "procedure_code": "74150",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "source": "CT-003.txt",
+          "distance": 0.8999,
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      ],
+      "reason": "Policy resolved using requested service and verified policy catalog."
+    },
+    "compliance": {
+      "review_status": "REQUIRES_ATTENTION",
+      "documentation_completeness": 100.0,
+      "required_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "submitted_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "imaging_justification",
+        "provider_order"
+      ],
+      "missing_documents": [],
+      "missing_fields": [],
+      "findings": [
+        {
+          "type": "PROCEDURE_CODE_MISMATCH",
+          "severity": "HIGH",
+          "description": "Submitted code 70551 does not match expected code 74150.",
+          "source": "CT-003",
+          "section": "SECTION 4: REVIEW WORKFLOW"
+        }
+      ],
+      "finding_count": 1,
+      "human_review_required": true,
+      "disclaimer": "Administrative documentation review only. Not a coverage or medical necessity decision."
+    },
+    "review": {
+      "executive_summary": "Administrative review completed. Human verification is required.",
+      "key_findings": [
+        "Submitted code 70551 does not match expected code 74150."
+      ],
+      "recommended_next_steps": [
+        "Review verified findings.",
+        "Obtain missing documentation where applicable.",
+        "Route to a human reviewer."
+      ],
+      "evidence_references": [
+        "ELIGIBILITY_DB",
+        "AUTHORIZATION",
+        "POLICY_1",
+        "POLICY_2",
+        "POLICY_3",
+        "POLICY_4",
+        "POLICY_5",
+        "POLICY_6"
+      ],
+      "review_status": "REQUIRES_ATTENTION",
+      "human_review_required": true,
+      "generation_method": "DETERMINISTIC_FALLBACK",
+      "model_used": null,
+      "evidence": {
+        "ELIGIBILITY_DB": {
+          "source": "insurance.db:members",
+          "content": {
+            "member_id": "MEM-00752",
+            "status": "ACTIVE",
+            "eligible": true,
+            "plan_type": "Demo EPO",
+            "coverage_start": "2025-11-28",
+            "coverage_end": "2027-05-27",
+            "reason": "Active coverage verified for service date.",
+            "source": "insurance.db:members"
+          }
+        },
+        "AUTHORIZATION": {
+          "source": "authorization_document",
+          "content": {
+            "case_id": "AUTH-2026-00004",
+            "member_id": "MEM-00752",
+            "provider_id": "PROV-017",
+            "service": "Abdominal CT",
+            "procedure_code": "70551",
+            "service_date": "2026-11-28",
+            "submitted_documents": [
+              "provider_order",
+              "clinical_notes",
+              "diagnosis_documentation",
+              "imaging_justification"
+            ]
+          }
+        },
+        "POLICY_1": {
+          "source": "CT-003.txt",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        "POLICY_2": {
+          "source": "CT-003.txt",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        "POLICY_3": {
+          "source": "CT-003.txt",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+        },
+        "POLICY_4": {
+          "source": "CT-003.txt",
+          "section": "SECTION 1: PURPOSE",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Abdominal CT."
+        },
+        "POLICY_5": {
+          "source": "CT-003.txt",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        "POLICY_6": {
+          "source": "CT-003.txt",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "warning": "ValueError"
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-11-28T19:00:20.351234+00:00",
+        "agent": "document_intelligence",
+        "status": "SUCCESS",
+        "message": "Authorization fields extracted and validated."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:20.357301+00:00",
+        "agent": "eligibility_verification",
+        "status": "SUCCESS",
+        "message": "ACTIVE"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:20.774723+00:00",
+        "agent": "policy_retrieval",
+        "status": "SUCCESS",
+        "message": "Policy status: RESOLVED; Policy ID: CT-003"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:20.777677+00:00",
+        "agent": "compliance_validation",
+        "status": "SUCCESS",
+        "message": "1 findings identified."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:20.779729+00:00",
+        "agent": "conditional_router",
+        "status": "ROUTED",
+        "message": "Authorization requires attention."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:24.757304+00:00",
+        "agent": "review_synthesis",
+        "status": "SUCCESS",
+        "message": "DETERMINISTIC_FALLBACK"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:24.758309+00:00",
+        "agent": "human_review_handoff",
+        "status": "PENDING",
+        "message": "No autonomous coverage decision made."
+      }
+    ],
+    "workflow_status": "AWAITING_HUMAN_REVIEW",
+    "error": null,
+    "processing_time_seconds": 5.823
+  },
+  {
+    "run_id": "2ed6c170-b24a-4f8e-a7ac-a5ef9d1c54d8",
+    "file_path": "C:\\Users\\madin\\claimguard-ai\\data\\cases\\documents\\AUTH-2026-00005.pdf",
+    "input_type": "PDF",
+    "authorization": {
+      "case_id": "AUTH-2026-00005",
+      "member_id": "MEM-00729",
+      "provider_id": "PROV-005",
+      "service": "Lumbar Spine MRI",
+      "procedure_code": "72148",
+      "service_date": "2026-11-28",
+      "submitted_documents": [
+        "provider_order",
+        "clinical_notes",
+        "prior_treatment_summary"
+      ]
+    },
+    "extraction": {
+      "authorization": {
+        "case_id": "AUTH-2026-00005",
+        "member_id": "MEM-00729",
+        "provider_id": "PROV-005",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "prior_treatment_summary"
+        ]
+      },
+      "source_file": "AUTH-2026-00005.pdf",
+      "page_count": 1,
+      "extraction_method": "LLM_STRUCTURED_OUTPUT",
+      "model_used": "gpt-4.1-mini-2025-04-14",
+      "processing_time_seconds": 1.761,
+      "missing_fields": [],
+      "input_tokens": 577,
+      "output_tokens": 66,
+      "warnings": []
+    },
+    "eligibility": {
+      "member_id": "MEM-00729",
+      "status": "INACTIVE",
+      "eligible": false,
+      "plan_type": "Demo PPO",
+      "coverage_start": "2025-11-28",
+      "coverage_end": "2026-10-29",
+      "reason": "Active coverage could not be confirmed for the requested service date.",
+      "source": "insurance.db:members"
+    },
+    "policy": {
+      "status": "RESOLVED",
+      "policy_id": "MRI-001",
+      "service": "Lumbar Spine MRI",
+      "submitted_procedure_code": "72148",
+      "expected_procedure_code": "72148",
+      "procedure_mismatch": false,
+      "required_documents": [
+        "provider_order",
+        "clinical_notes",
+        "diagnosis_documentation",
+        "prior_treatment_summary"
+      ],
+      "evidence": [
+        {
+          "rank": 1,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "source": "MRI-001.txt",
+          "distance": 0.5491,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        {
+          "rank": 2,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "source": "MRI-001.txt",
+          "distance": 0.5559,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        {
+          "rank": 3,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "source": "MRI-001.txt",
+          "distance": 0.5786,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+        },
+        {
+          "rank": 4,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "source": "MRI-001.txt",
+          "distance": 0.6328,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        {
+          "rank": 5,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "SECTION 1: PURPOSE",
+          "source": "MRI-001.txt",
+          "distance": 0.6579,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Lumbar Spine MRI."
+        },
+        {
+          "rank": 6,
+          "policy_id": "MRI-001",
+          "service": "Lumbar Spine MRI",
+          "procedure_code": "72148",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "source": "MRI-001.txt",
+          "distance": 0.8362,
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      ],
+      "reason": "Policy resolved using requested service and verified policy catalog."
+    },
+    "compliance": {
+      "review_status": "REQUIRES_ATTENTION",
+      "documentation_completeness": 75.0,
+      "required_documents": [
+        "clinical_notes",
+        "diagnosis_documentation",
+        "prior_treatment_summary",
+        "provider_order"
+      ],
+      "submitted_documents": [
+        "clinical_notes",
+        "prior_treatment_summary",
+        "provider_order"
+      ],
+      "missing_documents": [
+        "diagnosis_documentation"
+      ],
+      "missing_fields": [],
+      "findings": [
+        {
+          "type": "ELIGIBILITY_ISSUE",
+          "severity": "HIGH",
+          "description": "Active coverage could not be confirmed for the requested service date.",
+          "source": "insurance.db:members"
+        },
+        {
+          "type": "MISSING_DOCUMENTATION",
+          "severity": "MEDIUM",
+          "description": "Required document missing: diagnosis_documentation",
+          "source": "MRI-001",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS"
+        }
+      ],
+      "finding_count": 2,
+      "human_review_required": true,
+      "disclaimer": "Administrative documentation review only. Not a coverage or medical necessity decision."
+    },
+    "review": {
+      "executive_summary": "Administrative review completed. Human verification is required.",
+      "key_findings": [
+        "Active coverage could not be confirmed for the requested service date.",
+        "Required document missing: diagnosis_documentation"
+      ],
+      "recommended_next_steps": [
+        "Review verified findings.",
+        "Obtain missing documentation where applicable.",
+        "Route to a human reviewer."
+      ],
+      "evidence_references": [
+        "ELIGIBILITY_DB",
+        "AUTHORIZATION",
+        "POLICY_1",
+        "POLICY_2",
+        "POLICY_3",
+        "POLICY_4",
+        "POLICY_5",
+        "POLICY_6"
+      ],
+      "review_status": "REQUIRES_ATTENTION",
+      "human_review_required": true,
+      "generation_method": "DETERMINISTIC_FALLBACK",
+      "model_used": null,
+      "evidence": {
+        "ELIGIBILITY_DB": {
+          "source": "insurance.db:members",
+          "content": {
+            "member_id": "MEM-00729",
+            "status": "INACTIVE",
+            "eligible": false,
+            "plan_type": "Demo PPO",
+            "coverage_start": "2025-11-28",
+            "coverage_end": "2026-10-29",
+            "reason": "Active coverage could not be confirmed for the requested service date.",
+            "source": "insurance.db:members"
+          }
+        },
+        "AUTHORIZATION": {
+          "source": "authorization_document",
+          "content": {
+            "case_id": "AUTH-2026-00005",
+            "member_id": "MEM-00729",
+            "provider_id": "PROV-005",
+            "service": "Lumbar Spine MRI",
+            "procedure_code": "72148",
+            "service_date": "2026-11-28",
+            "submitted_documents": [
+              "provider_order",
+              "clinical_notes",
+              "prior_treatment_summary"
+            ]
+          }
+        },
+        "POLICY_1": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 4: REVIEW WORKFLOW",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+        },
+        "POLICY_2": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 2: MEMBER ELIGIBILITY",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 2: MEMBER ELIGIBILITY\n\nThe member must have active coverage\non the requested service date.\n\nInactive or unverified coverage must\nbe routed for human review."
+        },
+        "POLICY_3": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+        },
+        "POLICY_4": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 5: HUMAN OVERSIGHT",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+        },
+        "POLICY_5": {
+          "source": "MRI-001.txt",
+          "section": "SECTION 1: PURPOSE",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Lumbar Spine MRI."
+        },
+        "POLICY_6": {
+          "source": "MRI-001.txt",
+          "section": "CLAIMGUARD AI - FICTIONAL INSURANCE POLICY",
+          "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nCLAIMGUARD AI - FICTIONAL INSURANCE POLICY\n\nPolicy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\nEffective Date: 2026-01-01"
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "warning": "ValueError"
+    },
+    "audit_events": [
+      {
+        "timestamp": "2026-11-28T19:00:26.526040+00:00",
+        "agent": "document_intelligence",
+        "status": "SUCCESS",
+        "message": "Authorization fields extracted and validated."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:26.529042+00:00",
+        "agent": "eligibility_verification",
+        "status": "SUCCESS",
+        "message": "INACTIVE"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:26.907150+00:00",
+        "agent": "policy_retrieval",
+        "status": "SUCCESS",
+        "message": "Policy status: RESOLVED; Policy ID: MRI-001"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:26.908155+00:00",
+        "agent": "compliance_validation",
+        "status": "SUCCESS",
+        "message": "2 findings identified."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:26.909324+00:00",
+        "agent": "conditional_router",
+        "status": "ROUTED",
+        "message": "Authorization requires attention."
+      },
+      {
+        "timestamp": "2026-11-28T19:00:30.693691+00:00",
+        "agent": "review_synthesis",
+        "status": "SUCCESS",
+        "message": "DETERMINISTIC_FALLBACK"
+      },
+      {
+        "timestamp": "2026-11-28T19:00:30.694691+00:00",
+        "agent": "human_review_handoff",
+        "status": "PENDING",
+        "message": "No autonomous coverage decision made."
+      }
+    ],
+    "workflow_status": "AWAITING_HUMAN_REVIEW",
+    "error": null,
+    "processing_time_seconds": 5.935
+  }
+]

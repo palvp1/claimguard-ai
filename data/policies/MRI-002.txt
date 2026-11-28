@@ -1,0 +1,56 @@
+
+CLAIMGUARD AI - FICTIONAL INSURANCE POLICY
+
+Policy ID: MRI-002
+Service: Brain MRI
+Procedure Code: 70551
+Version: 1.0
+Effective Date: 2026-01-01
+
+SECTION 1: PURPOSE
+
+This fictional policy demonstrates
+prior authorization documentation review
+for Brain MRI.
+
+SECTION 2: MEMBER ELIGIBILITY
+
+The member must have active coverage
+on the requested service date.
+
+Inactive or unverified coverage must
+be routed for human review.
+
+SECTION 3: DOCUMENTATION REQUIREMENTS
+
+The following documents are required
+for this synthetic workflow:
+
+3.1 Provider Order
+3.2 Clinical Notes
+3.3 Diagnosis Documentation
+3.4 Prior Treatment Summary
+
+
+SECTION 4: REVIEW WORKFLOW
+
+Missing documentation must be identified
+and communicated to a human reviewer.
+
+A procedure code mismatch must be flagged
+for manual investigation.
+
+Documentation completeness does not
+establish medical necessity or guarantee
+insurance coverage.
+
+SECTION 5: HUMAN OVERSIGHT
+
+The AI system must not independently
+approve or deny medical services.
+
+DISCLAIMER
+
+This is a fictional educational policy.
+It is not a real insurance coverage policy
+or clinical guideline.

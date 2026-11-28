@@ -1,0 +1,58 @@
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: claimguard-api
+
+    command: >
+      uvicorn api.main:app
+      --host 0.0.0.0
+      --port 8000
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./data:/app/data
+      - ./vector_store:/app/vector_store
+      - ./reports:/app/reports
+
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: claimguard-frontend
+
+    command: >
+      streamlit run app.py
+      --server.address=0.0.0.0
+      --server.port=8501
+      --server.headless=true
+
+    ports:
+      - "127.0.0.1:8502:8501"
+
+    environment:
+      CLAIMGUARD_API_URL: http://api:8000
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    restart: unless-stopped

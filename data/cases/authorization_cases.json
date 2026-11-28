@@ -1,0 +1,3122 @@
+[
+  {
+    "case_id": "AUTH-2026-00001",
+    "member_id": "MEM-00355",
+    "provider_id": "PROV-021",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00001.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00002",
+    "member_id": "MEM-00926",
+    "provider_id": "PROV-016",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00002.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00003",
+    "member_id": "MEM-00222",
+    "provider_id": "PROV-008",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00003.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00004",
+    "member_id": "MEM-00752",
+    "provider_id": "PROV-017",
+    "service": "Abdominal CT",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00004.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00005",
+    "member_id": "MEM-00729",
+    "provider_id": "PROV-005",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00005.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00006",
+    "member_id": "MEM-00995",
+    "provider_id": "PROV-019",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00006.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00007",
+    "member_id": "MEM-00438",
+    "provider_id": "PROV-025",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00007.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00008",
+    "member_id": "MEM-00116",
+    "provider_id": "PROV-001",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00008.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00009",
+    "member_id": "MEM-00083",
+    "provider_id": "PROV-009",
+    "service": "Sinus CT",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00009.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00010",
+    "member_id": "MEM-00078",
+    "provider_id": "PROV-026",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00010.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00011",
+    "member_id": "MEM-00597",
+    "provider_id": "PROV-010",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00011.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00012",
+    "member_id": "MEM-00908",
+    "provider_id": "PROV-014",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00012.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00013",
+    "member_id": "MEM-00127",
+    "provider_id": "PROV-021",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00013.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00014",
+    "member_id": "MEM-00633",
+    "provider_id": "PROV-009",
+    "service": "Pelvic CT",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00014.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00015",
+    "member_id": "MEM-00611",
+    "provider_id": "PROV-017",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00015.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00016",
+    "member_id": "MEM-00956",
+    "provider_id": "PROV-005",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00016.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00017",
+    "member_id": "MEM-00391",
+    "provider_id": "PROV-019",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00017.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00018",
+    "member_id": "MEM-00611",
+    "provider_id": "PROV-023",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00018.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00019",
+    "member_id": "MEM-00867",
+    "provider_id": "PROV-002",
+    "service": "Chest CT",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00019.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00020",
+    "member_id": "MEM-00144",
+    "provider_id": "PROV-004",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00020.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00021",
+    "member_id": "MEM-00717",
+    "provider_id": "PROV-020",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00021.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00022",
+    "member_id": "MEM-00370",
+    "provider_id": "PROV-004",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00022.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00023",
+    "member_id": "MEM-00258",
+    "provider_id": "PROV-023",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00023.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00024",
+    "member_id": "MEM-00193",
+    "provider_id": "PROV-012",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00024.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00025",
+    "member_id": "MEM-00968",
+    "provider_id": "PROV-006",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00025.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00026",
+    "member_id": "MEM-00153",
+    "provider_id": "PROV-024",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00026.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00027",
+    "member_id": "MEM-00870",
+    "provider_id": "PROV-025",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00027.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00028",
+    "member_id": "MEM-00674",
+    "provider_id": "PROV-026",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00028.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00029",
+    "member_id": "MEM-00329",
+    "provider_id": "PROV-003",
+    "service": "Chest CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00029.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00030",
+    "member_id": "MEM-00119",
+    "provider_id": "PROV-015",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00030.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00031",
+    "member_id": "MEM-00431",
+    "provider_id": "PROV-002",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00031.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00032",
+    "member_id": "MEM-00666",
+    "provider_id": "PROV-012",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00032.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00033",
+    "member_id": "MEM-00484",
+    "provider_id": "PROV-025",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00033.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00034",
+    "member_id": "MEM-00673",
+    "provider_id": "PROV-008",
+    "service": "Brain MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00034.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00035",
+    "member_id": "MEM-00019",
+    "provider_id": "PROV-028",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00035.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00036",
+    "member_id": "MEM-00288",
+    "provider_id": "PROV-002",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00036.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00037",
+    "member_id": "MEM-00436",
+    "provider_id": "PROV-030",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00037.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00038",
+    "member_id": "MEM-00318",
+    "provider_id": "PROV-030",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00038.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00039",
+    "member_id": "MEM-00652",
+    "provider_id": "PROV-008",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00039.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00040",
+    "member_id": "MEM-00463",
+    "provider_id": "PROV-030",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00040.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00041",
+    "member_id": "MEM-00328",
+    "provider_id": "PROV-027",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00041.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00042",
+    "member_id": "MEM-00671",
+    "provider_id": "PROV-004",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00042.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00043",
+    "member_id": "MEM-00089",
+    "provider_id": "PROV-006",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00043.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00044",
+    "member_id": "MEM-00951",
+    "provider_id": "PROV-002",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00044.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00045",
+    "member_id": "MEM-00113",
+    "provider_id": "PROV-028",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00045.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00046",
+    "member_id": "MEM-00916",
+    "provider_id": "PROV-028",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00046.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00047",
+    "member_id": "MEM-00392",
+    "provider_id": "PROV-018",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00047.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00048",
+    "member_id": "MEM-00043",
+    "provider_id": "PROV-012",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00048.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00049",
+    "member_id": "MEM-00351",
+    "provider_id": "PROV-024",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00049.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00050",
+    "member_id": "MEM-00434",
+    "provider_id": "PROV-012",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00050.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00051",
+    "member_id": "MEM-00580",
+    "provider_id": "PROV-025",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00051.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00052",
+    "member_id": "MEM-00870",
+    "provider_id": "PROV-005",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00052.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00053",
+    "member_id": "MEM-00794",
+    "provider_id": "PROV-001",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00053.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00054",
+    "member_id": "MEM-00638",
+    "provider_id": "PROV-021",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00054.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00055",
+    "member_id": "MEM-00674",
+    "provider_id": "PROV-025",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00055.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00056",
+    "member_id": "MEM-00876",
+    "provider_id": "PROV-024",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00056.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00057",
+    "member_id": "MEM-00129",
+    "provider_id": "PROV-017",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00057.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00058",
+    "member_id": "MEM-00818",
+    "provider_id": "PROV-016",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00058.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00059",
+    "member_id": "MEM-00169",
+    "provider_id": "PROV-003",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00059.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00060",
+    "member_id": "MEM-00413",
+    "provider_id": "PROV-023",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00060.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00061",
+    "member_id": "MEM-00540",
+    "provider_id": "PROV-024",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00061.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00062",
+    "member_id": "MEM-00681",
+    "provider_id": "PROV-017",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00062.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00063",
+    "member_id": "MEM-00784",
+    "provider_id": "PROV-003",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00063.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00064",
+    "member_id": "MEM-00667",
+    "provider_id": "PROV-014",
+    "service": "Sinus CT",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00064.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00065",
+    "member_id": "MEM-00421",
+    "provider_id": "PROV-009",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00065.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00066",
+    "member_id": "MEM-00947",
+    "provider_id": "PROV-013",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00066.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00067",
+    "member_id": "MEM-00380",
+    "provider_id": "PROV-009",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00067.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00068",
+    "member_id": "MEM-00119",
+    "provider_id": "PROV-007",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00068.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00069",
+    "member_id": "MEM-00922",
+    "provider_id": "PROV-005",
+    "service": "Knee MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00069.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00070",
+    "member_id": "MEM-00314",
+    "provider_id": "PROV-015",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00070.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00071",
+    "member_id": "MEM-00482",
+    "provider_id": "PROV-004",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00071.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00072",
+    "member_id": "MEM-00429",
+    "provider_id": "PROV-015",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00072.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00073",
+    "member_id": "MEM-00866",
+    "provider_id": "PROV-009",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00073.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00074",
+    "member_id": "MEM-00110",
+    "provider_id": "PROV-026",
+    "service": "Brain MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00074.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00075",
+    "member_id": "MEM-00078",
+    "provider_id": "PROV-027",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00075.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00076",
+    "member_id": "MEM-00175",
+    "provider_id": "PROV-003",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00076.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00077",
+    "member_id": "MEM-00427",
+    "provider_id": "PROV-017",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00077.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00078",
+    "member_id": "MEM-00589",
+    "provider_id": "PROV-009",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00078.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00079",
+    "member_id": "MEM-00034",
+    "provider_id": "PROV-028",
+    "service": "Knee MRI",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00079.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00080",
+    "member_id": "MEM-00463",
+    "provider_id": "PROV-015",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00080.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00081",
+    "member_id": "MEM-00951",
+    "provider_id": "PROV-026",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00081.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00082",
+    "member_id": "MEM-00148",
+    "provider_id": "PROV-002",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00082.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00083",
+    "member_id": "MEM-00251",
+    "provider_id": "PROV-007",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00083.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00084",
+    "member_id": "MEM-00445",
+    "provider_id": "PROV-019",
+    "service": "Chest CT",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00084.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00085",
+    "member_id": "MEM-00486",
+    "provider_id": "PROV-001",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00085.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00086",
+    "member_id": "MEM-00233",
+    "provider_id": "PROV-029",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00086.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00087",
+    "member_id": "MEM-00957",
+    "provider_id": "PROV-003",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00087.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00088",
+    "member_id": "MEM-00248",
+    "provider_id": "PROV-002",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00088.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00089",
+    "member_id": "MEM-00060",
+    "provider_id": "PROV-030",
+    "service": "Abdominal CT",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00089.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00090",
+    "member_id": "MEM-00827",
+    "provider_id": "PROV-016",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00090.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00091",
+    "member_id": "MEM-00455",
+    "provider_id": "PROV-022",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00091.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00092",
+    "member_id": "MEM-00202",
+    "provider_id": "PROV-007",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00092.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00093",
+    "member_id": "MEM-00557",
+    "provider_id": "PROV-009",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00093.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00094",
+    "member_id": "MEM-00176",
+    "provider_id": "PROV-020",
+    "service": "Abdominal CT",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00094.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00095",
+    "member_id": "MEM-00434",
+    "provider_id": "PROV-016",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00095.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00096",
+    "member_id": "MEM-00647",
+    "provider_id": "PROV-016",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00096.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00097",
+    "member_id": "MEM-00107",
+    "provider_id": "PROV-013",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00097.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00098",
+    "member_id": "MEM-00818",
+    "provider_id": "PROV-007",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00098.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00099",
+    "member_id": "MEM-00295",
+    "provider_id": "PROV-026",
+    "service": "Pelvic CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00099.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00100",
+    "member_id": "MEM-00749",
+    "provider_id": "PROV-016",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00100.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00101",
+    "member_id": "MEM-00924",
+    "provider_id": "PROV-016",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00101.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00102",
+    "member_id": "MEM-00665",
+    "provider_id": "PROV-013",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00102.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00103",
+    "member_id": "MEM-00319",
+    "provider_id": "PROV-001",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00103.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00104",
+    "member_id": "MEM-00701",
+    "provider_id": "PROV-001",
+    "service": "Head CT",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00104.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00105",
+    "member_id": "MEM-00094",
+    "provider_id": "PROV-017",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00105.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00106",
+    "member_id": "MEM-00908",
+    "provider_id": "PROV-019",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00106.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00107",
+    "member_id": "MEM-00188",
+    "provider_id": "PROV-008",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00107.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00108",
+    "member_id": "MEM-00515",
+    "provider_id": "PROV-018",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00108.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00109",
+    "member_id": "MEM-00905",
+    "provider_id": "PROV-019",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00109.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00110",
+    "member_id": "MEM-00721",
+    "provider_id": "PROV-006",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00110.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00111",
+    "member_id": "MEM-00695",
+    "provider_id": "PROV-011",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00111.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00112",
+    "member_id": "MEM-00694",
+    "provider_id": "PROV-023",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00112.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00113",
+    "member_id": "MEM-00260",
+    "provider_id": "PROV-019",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00113.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00114",
+    "member_id": "MEM-00992",
+    "provider_id": "PROV-018",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00114.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00115",
+    "member_id": "MEM-00317",
+    "provider_id": "PROV-002",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00115.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00116",
+    "member_id": "MEM-00068",
+    "provider_id": "PROV-008",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00116.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00117",
+    "member_id": "MEM-00262",
+    "provider_id": "PROV-017",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00117.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00118",
+    "member_id": "MEM-00019",
+    "provider_id": "PROV-011",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00118.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00119",
+    "member_id": "MEM-00238",
+    "provider_id": "PROV-011",
+    "service": "Sinus CT",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00119.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00120",
+    "member_id": "MEM-00634",
+    "provider_id": "PROV-001",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00120.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00121",
+    "member_id": "MEM-00688",
+    "provider_id": "PROV-023",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00121.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00122",
+    "member_id": "MEM-00916",
+    "provider_id": "PROV-028",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00122.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00123",
+    "member_id": "MEM-00742",
+    "provider_id": "PROV-003",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00123.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00124",
+    "member_id": "MEM-00838",
+    "provider_id": "PROV-019",
+    "service": "Head CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00124.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00125",
+    "member_id": "MEM-00685",
+    "provider_id": "PROV-011",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00125.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00126",
+    "member_id": "MEM-00186",
+    "provider_id": "PROV-024",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00126.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00127",
+    "member_id": "MEM-00935",
+    "provider_id": "PROV-021",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00127.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00128",
+    "member_id": "MEM-00317",
+    "provider_id": "PROV-023",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00128.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00129",
+    "member_id": "MEM-00819",
+    "provider_id": "PROV-008",
+    "service": "Pelvic CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00129.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00130",
+    "member_id": "MEM-00317",
+    "provider_id": "PROV-010",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00130.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00131",
+    "member_id": "MEM-00154",
+    "provider_id": "PROV-006",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00131.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00132",
+    "member_id": "MEM-00834",
+    "provider_id": "PROV-028",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00132.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00133",
+    "member_id": "MEM-00064",
+    "provider_id": "PROV-006",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00133.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00134",
+    "member_id": "MEM-00380",
+    "provider_id": "PROV-021",
+    "service": "Sinus CT",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00134.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00135",
+    "member_id": "MEM-00208",
+    "provider_id": "PROV-005",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00135.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00136",
+    "member_id": "MEM-00884",
+    "provider_id": "PROV-003",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00136.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00137",
+    "member_id": "MEM-00416",
+    "provider_id": "PROV-006",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00137.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00138",
+    "member_id": "MEM-00674",
+    "provider_id": "PROV-015",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00138.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00139",
+    "member_id": "MEM-00315",
+    "provider_id": "PROV-008",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00139.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00140",
+    "member_id": "MEM-00704",
+    "provider_id": "PROV-026",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00140.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00141",
+    "member_id": "MEM-00856",
+    "provider_id": "PROV-001",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00141.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00142",
+    "member_id": "MEM-00459",
+    "provider_id": "PROV-024",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00142.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00143",
+    "member_id": "MEM-00314",
+    "provider_id": "PROV-029",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00143.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00144",
+    "member_id": "MEM-00579",
+    "provider_id": "PROV-012",
+    "service": "Chest CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00144.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00145",
+    "member_id": "MEM-00748",
+    "provider_id": "PROV-027",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00145.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00146",
+    "member_id": "MEM-00932",
+    "provider_id": "PROV-028",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00146.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00147",
+    "member_id": "MEM-00765",
+    "provider_id": "PROV-006",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00147.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00148",
+    "member_id": "MEM-00116",
+    "provider_id": "PROV-026",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00148.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00149",
+    "member_id": "MEM-00354",
+    "provider_id": "PROV-011",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00149.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00150",
+    "member_id": "MEM-00208",
+    "provider_id": "PROV-011",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00150.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00151",
+    "member_id": "MEM-00448",
+    "provider_id": "PROV-006",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00151.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00152",
+    "member_id": "MEM-00644",
+    "provider_id": "PROV-011",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00152.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00153",
+    "member_id": "MEM-00929",
+    "provider_id": "PROV-023",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00153.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00154",
+    "member_id": "MEM-00510",
+    "provider_id": "PROV-020",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00154.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00155",
+    "member_id": "MEM-00307",
+    "provider_id": "PROV-004",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00155.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00156",
+    "member_id": "MEM-00242",
+    "provider_id": "PROV-007",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00156.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00157",
+    "member_id": "MEM-00823",
+    "provider_id": "PROV-022",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00157.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00158",
+    "member_id": "MEM-00589",
+    "provider_id": "PROV-008",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00158.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00159",
+    "member_id": "MEM-00058",
+    "provider_id": "PROV-019",
+    "service": "Brain MRI",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00159.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00160",
+    "member_id": "MEM-00943",
+    "provider_id": "PROV-002",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00160.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00161",
+    "member_id": "MEM-00004",
+    "provider_id": "PROV-014",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00161.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00162",
+    "member_id": "MEM-00354",
+    "provider_id": "PROV-007",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00162.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00163",
+    "member_id": "MEM-00057",
+    "provider_id": "PROV-007",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00163.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00164",
+    "member_id": "MEM-00752",
+    "provider_id": "PROV-003",
+    "service": "Knee MRI",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00164.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00165",
+    "member_id": "MEM-00223",
+    "provider_id": "PROV-026",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00165.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00166",
+    "member_id": "MEM-00553",
+    "provider_id": "PROV-016",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00166.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00167",
+    "member_id": "MEM-00111",
+    "provider_id": "PROV-006",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00167.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00168",
+    "member_id": "MEM-00749",
+    "provider_id": "PROV-012",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00168.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00169",
+    "member_id": "MEM-00526",
+    "provider_id": "PROV-009",
+    "service": "Knee MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00169.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00170",
+    "member_id": "MEM-00875",
+    "provider_id": "PROV-008",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00170.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00171",
+    "member_id": "MEM-00663",
+    "provider_id": "PROV-002",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00171.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00172",
+    "member_id": "MEM-00893",
+    "provider_id": "PROV-003",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00172.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00173",
+    "member_id": "MEM-00802",
+    "provider_id": "PROV-025",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00173.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00174",
+    "member_id": "MEM-00270",
+    "provider_id": "PROV-002",
+    "service": "Sinus CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00174.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00175",
+    "member_id": "MEM-00973",
+    "provider_id": "PROV-018",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00175.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00176",
+    "member_id": "MEM-00672",
+    "provider_id": "PROV-029",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00176.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00177",
+    "member_id": "MEM-00559",
+    "provider_id": "PROV-003",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00177.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00178",
+    "member_id": "MEM-00064",
+    "provider_id": "PROV-017",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00178.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00179",
+    "member_id": "MEM-00609",
+    "provider_id": "PROV-004",
+    "service": "Sinus CT",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00179.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00180",
+    "member_id": "MEM-00317",
+    "provider_id": "PROV-007",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00180.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00181",
+    "member_id": "MEM-00153",
+    "provider_id": "PROV-002",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00181.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00182",
+    "member_id": "MEM-00096",
+    "provider_id": "PROV-007",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00182.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00183",
+    "member_id": "MEM-00486",
+    "provider_id": "PROV-011",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00183.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00184",
+    "member_id": "MEM-00107",
+    "provider_id": "PROV-018",
+    "service": "Brain MRI",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00184.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00185",
+    "member_id": "MEM-00649",
+    "provider_id": "PROV-017",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00185.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00186",
+    "member_id": "MEM-00013",
+    "provider_id": "PROV-026",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00186.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00187",
+    "member_id": "MEM-00689",
+    "provider_id": "PROV-004",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00187.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00188",
+    "member_id": "MEM-00290",
+    "provider_id": "PROV-005",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00188.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00189",
+    "member_id": "MEM-00690",
+    "provider_id": "PROV-030",
+    "service": "Sinus CT",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00189.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00190",
+    "member_id": "MEM-00205",
+    "provider_id": "PROV-028",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00190.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00191",
+    "member_id": "MEM-00412",
+    "provider_id": "PROV-029",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00191.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00192",
+    "member_id": "MEM-00313",
+    "provider_id": "PROV-021",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00192.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00193",
+    "member_id": "MEM-00889",
+    "provider_id": "PROV-002",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00193.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00194",
+    "member_id": "MEM-00333",
+    "provider_id": "PROV-005",
+    "service": "Knee MRI",
+    "procedure_code": "74150",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00194.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00195",
+    "member_id": "MEM-00787",
+    "provider_id": "PROV-013",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00195.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00196",
+    "member_id": "MEM-00815",
+    "provider_id": "PROV-008",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00196.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00197",
+    "member_id": "MEM-00884",
+    "provider_id": "PROV-030",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00197.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00198",
+    "member_id": "MEM-00746",
+    "provider_id": "PROV-001",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00198.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00199",
+    "member_id": "MEM-00971",
+    "provider_id": "PROV-010",
+    "service": "Head CT",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00199.pdf",
+    "synthetic": true
+  },
+  {
+    "case_id": "AUTH-2026-00200",
+    "member_id": "MEM-00943",
+    "provider_id": "PROV-028",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "service_date": "2026-11-28",
+    "submitted_documents": [
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "document_path": "data/cases/documents/AUTH-2026-00200.pdf",
+    "synthetic": true
+  }
+]

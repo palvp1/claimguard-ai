@@ -1,0 +1,3335 @@
+{
+  "status": "COMPLETED",
+  "evaluation_type": "Live PDF-to-human-review evaluation",
+  "synthetic_data_only": true,
+  "metrics": {
+    "evaluation_cases": 50,
+    "successfully_processed": 50,
+    "processing_errors": 0,
+    "document_extraction_field_accuracy": 100.0,
+    "document_extraction_exact_match": 100.0,
+    "structured_output_success": 100.0,
+    "eligibility_accuracy": 100.0,
+    "policy_resolution_accuracy": 100.0,
+    "missing_document_exact_match": 100.0,
+    "missing_document_precision": 100.0,
+    "missing_document_recall": 100.0,
+    "missing_document_f1": 100.0,
+    "procedure_mismatch_accuracy": 100.0,
+    "review_classification_accuracy": 100.0,
+    "synthesis_status_consistency": 100.0,
+    "llm_synthesis_success_rate": 100.0,
+    "deterministic_fallback_count": 0,
+    "evidence_reference_id_validity": 100.0,
+    "cases_with_valid_evidence_references": 100.0,
+    "human_review_requirement_rate": 100.0,
+    "all_checks_pass_rate": 100.0,
+    "average_latency_seconds": 5.082,
+    "median_latency_seconds": 4.911,
+    "total_input_tokens": 101191,
+    "total_output_tokens": 13100,
+    "total_evaluation_time_seconds": 254.36
+  },
+  "scenario_metrics": {
+    "DOCUMENTATION_COMPLETE": {
+      "cases": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 100.0
+    },
+    "MISSING_DOCUMENTATION": {
+      "cases": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 100.0
+    },
+    "INACTIVE_COVERAGE": {
+      "cases": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 100.0
+    },
+    "PROCEDURE_MISMATCH": {
+      "cases": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 100.0
+    },
+    "MULTIPLE_ISSUES": {
+      "cases": 10,
+      "passed": 10,
+      "failed": 0,
+      "pass_rate": 100.0
+    }
+  },
+  "limitations": [
+    "Evaluation uses synthetic PDF manifests.",
+    "Policies and member records are fictional.",
+    "Evidence reference validity checks IDs, not semantic entailment.",
+    "Missing-document F1 is calculated on successfully processed cases.",
+    "Token totals reflect reported usage and may exclude retries, failed calls and embeddings.",
+    "Results do not establish clinical accuracy or production healthcare readiness."
+  ],
+  "case_results": [
+    {
+      "case_id": "AUTH-2026-00071",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00071",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00071",
+        "member_id": "MEM-00482",
+        "provider_id": "PROV-004",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00482 has complete documentation and verified active coverage. No discrepancies or missing documents were identified in the submitted materials.",
+      "input_tokens": 1972,
+      "output_tokens": 282,
+      "processing_time_seconds": 6.957
+    },
+    {
+      "case_id": "AUTH-2026-00067",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00067",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "imaging_justification"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00067",
+        "member_id": "MEM-00380",
+        "provider_id": "PROV-009",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [
+          "imaging_justification"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00380 has active coverage verified. However, the required imaging justification document is missing from the submitted materials, which necessitates further human review.",
+      "input_tokens": 2007,
+      "output_tokens": 249,
+      "processing_time_seconds": 4.455
+    },
+    {
+      "case_id": "AUTH-2026-00163",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00163",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00163",
+        "member_id": "MEM-00057",
+        "provider_id": "PROV-007",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Brain MRI on 2026-11-28 was submitted with all required documentation. However, the member's insurance coverage was inactive on the requested service date, preventing confirmation of active coverage.",
+      "input_tokens": 2022,
+      "output_tokens": 266,
+      "processing_time_seconds": 4.748
+    },
+    {
+      "case_id": "AUTH-2026-00014",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00014",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00014",
+        "member_id": "MEM-00633",
+        "provider_id": "PROV-009",
+        "service": "Pelvic CT",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (73721) and the expected code (72192) per policy CT-004.",
+      "input_tokens": 2037,
+      "output_tokens": 252,
+      "processing_time_seconds": 5.095
+    },
+    {
+      "case_id": "AUTH-2026-00040",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00040",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "imaging_justification"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00040",
+        "member_id": "MEM-00463",
+        "provider_id": "PROV-030",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [
+          "imaging_justification"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The review identified that the member did not have active insurance coverage on the requested service date for the Head CT procedure. Additionally, the required imaging justification document was not submitted with the authorization request. These issues require human review before further processing.",
+      "input_tokens": 2061,
+      "output_tokens": 216,
+      "processing_time_seconds": 4.424
+    },
+    {
+      "case_id": "AUTH-2026-00041",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00041",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00041",
+        "member_id": "MEM-00328",
+        "provider_id": "PROV-027",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00328 has complete documentation and verified active coverage. No discrepancies or missing documents were identified. The case is ready for human review to assess medical necessity and coverage eligibility.",
+      "input_tokens": 1972,
+      "output_tokens": 272,
+      "processing_time_seconds": 4.911
+    },
+    {
+      "case_id": "AUTH-2026-00132",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00132",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00132",
+        "member_id": "MEM-00834",
+        "provider_id": "PROV-028",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 4,
+      "valid_reference_count": 4,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-001",
+        "missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Lumbar Spine MRI on 2026-11-28 has active member coverage and submitted key documents but lacks the required prior treatment summary. This missing documentation requires human review before further processing.",
+      "input_tokens": 2028,
+      "output_tokens": 252,
+      "processing_time_seconds": 4.811
+    },
+    {
+      "case_id": "AUTH-2026-00128",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00128",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00128",
+        "member_id": "MEM-00317",
+        "provider_id": "PROV-023",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Head CT on 2026-11-28 requires human review due to inactive member coverage on the service date. All required documentation was submitted, but eligibility could not be confirmed.",
+      "input_tokens": 2024,
+      "output_tokens": 240,
+      "processing_time_seconds": 5.014
+    },
+    {
+      "case_id": "AUTH-2026-00149",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00149",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "MRI-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00149",
+        "member_id": "MEM-00354",
+        "provider_id": "PROV-011",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-001",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for Lumbar Spine MRI on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (70551) and the expected code (72148).",
+      "input_tokens": 2046,
+      "output_tokens": 247,
+      "processing_time_seconds": 4.603
+    },
+    {
+      "case_id": "AUTH-2026-00010",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00010",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "MRI-004",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00010",
+        "member_id": "MEM-00078",
+        "provider_id": "PROV-026",
+        "service": "Cervical Spine MRI",
+        "procedure_code": "72141",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-004",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The review identified that the member does not have active insurance coverage on the requested service date for the Cervical Spine MRI. Additionally, the required provider order document is missing from the submitted materials. These issues prevent a complete assessment and require human review for further action.",
+      "input_tokens": 2083,
+      "output_tokens": 263,
+      "processing_time_seconds": 4.535
+    },
+    {
+      "case_id": "AUTH-2026-00096",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00096",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00096",
+        "member_id": "MEM-00647",
+        "provider_id": "PROV-016",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-002",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for Chest CT (procedure code 71250) for member MEM-00647 on 2026-11-28 is ready for human review. The member has active and verified coverage for the service date. All required documentation has been submitted without discrepancies.",
+      "input_tokens": 1972,
+      "output_tokens": 265,
+      "processing_time_seconds": 4.985
+    },
+    {
+      "case_id": "AUTH-2026-00157",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00157",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "CT-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "diagnosis_documentation"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00157",
+        "member_id": "MEM-00823",
+        "provider_id": "PROV-022",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-002",
+        "missing_documents": [
+          "diagnosis_documentation"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Chest CT (procedure code 71250) on 2026-11-28 for member MEM-00823 has active coverage verified. However, the required diagnosis documentation is missing from the submitted materials, which prevents completion of the review.",
+      "input_tokens": 2008,
+      "output_tokens": 250,
+      "processing_time_seconds": 4.911
+    },
+    {
+      "case_id": "AUTH-2026-00043",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00043",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00043",
+        "member_id": "MEM-00089",
+        "provider_id": "PROV-006",
+        "service": "Pelvic CT",
+        "procedure_code": "72192",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT on 2026-11-28 requires human review due to inactive member coverage on the service date. All required documentation was submitted, but eligibility could not be confirmed.",
+      "input_tokens": 2035,
+      "output_tokens": 266,
+      "processing_time_seconds": 4.912
+    },
+    {
+      "case_id": "AUTH-2026-00019",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00019",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00019",
+        "member_id": "MEM-00867",
+        "provider_id": "PROV-002",
+        "service": "Chest CT",
+        "procedure_code": "72141",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-002",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Chest CT with procedure code 72141 requires human review due to a procedure code mismatch. The member has active coverage for the service date, and all required documentation has been submitted. However, the submitted procedure code does not match the expected code per policy, necessitating further investigation.",
+      "input_tokens": 2026,
+      "output_tokens": 280,
+      "processing_time_seconds": 5.216
+    },
+    {
+      "case_id": "AUTH-2026-00080",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00080",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00080",
+        "member_id": "MEM-00463",
+        "provider_id": "PROV-015",
+        "service": "Abdominal CT",
+        "procedure_code": "74150",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-003",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for an Abdominal CT on 2026-11-28 requires human review due to inactive member coverage on the service date and missing required documentation.",
+      "input_tokens": 2074,
+      "output_tokens": 229,
+      "processing_time_seconds": 4.911
+    },
+    {
+      "case_id": "AUTH-2026-00141",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00141",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00141",
+        "member_id": "MEM-00856",
+        "provider_id": "PROV-001",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Brain MRI (procedure code 70551) on 2026-11-28 for member MEM-00856 has been reviewed for administrative completeness. The member has active and verified coverage for the service date under the Demo HMO plan. All required documentation has been submitted as per policy requirements.",
+      "input_tokens": 1970,
+      "output_tokens": 282,
+      "processing_time_seconds": 4.81
+    },
+    {
+      "case_id": "AUTH-2026-00167",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00167",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00167",
+        "member_id": "MEM-00111",
+        "provider_id": "PROV-006",
+        "service": "Shoulder MRI",
+        "procedure_code": "73221",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-005",
+        "missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Shoulder MRI (procedure code 73221) for member MEM-00111 has active coverage verified for the service date 2026-11-28. However, the review identified a missing required document, the prior treatment summary, which is necessary for completeness according to policy MRI-005.",
+      "input_tokens": 2006,
+      "output_tokens": 261,
+      "processing_time_seconds": 4.808
+    },
+    {
+      "case_id": "AUTH-2026-00168",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00168",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00168",
+        "member_id": "MEM-00749",
+        "provider_id": "PROV-012",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The review identified a high-severity eligibility issue due to inactive member coverage on the requested service date for the Head CT procedure. All required documentation was submitted, but active coverage could not be confirmed.",
+      "input_tokens": 2024,
+      "output_tokens": 244,
+      "processing_time_seconds": 4.501
+    },
+    {
+      "case_id": "AUTH-2026-00119",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00119",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00119",
+        "member_id": "MEM-00238",
+        "provider_id": "PROV-011",
+        "service": "Sinus CT",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-005",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for Sinus CT on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (73721) and the expected code (70486) per policy CT-005. No documents are missing, but this discrepancy requires manual review.",
+      "input_tokens": 2037,
+      "output_tokens": 276,
+      "processing_time_seconds": 4.913
+    },
+    {
+      "case_id": "AUTH-2026-00120",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00120",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "MRI-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00120",
+        "member_id": "MEM-00634",
+        "provider_id": "PROV-001",
+        "service": "Knee MRI",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-003",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The review identified that the member did not have active coverage on the requested service date for the Knee MRI. Additionally, the required provider order document was not submitted with the authorization request. These issues require human review before further processing.",
+      "input_tokens": 2061,
+      "output_tokens": 230,
+      "processing_time_seconds": 4.092
+    },
+    {
+      "case_id": "AUTH-2026-00101",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00101",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00101",
+        "member_id": "MEM-00924",
+        "provider_id": "PROV-016",
+        "service": "Pelvic CT",
+        "procedure_code": "72192",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for Pelvic CT (procedure code 72192) for member MEM-00924 has complete documentation and verified active coverage for the service date. The case is ready for human review to assess medical necessity and coverage eligibility.",
+      "input_tokens": 1983,
+      "output_tokens": 283,
+      "processing_time_seconds": 5.21
+    },
+    {
+      "case_id": "AUTH-2026-00117",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00117",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "CT-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00117",
+        "member_id": "MEM-00262",
+        "provider_id": "PROV-017",
+        "service": "Sinus CT",
+        "procedure_code": "70486",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-005",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for Sinus CT (procedure code 70486) for member MEM-00262 has active coverage verified for the service date 2026-11-28. However, the required provider order document is missing from the submitted materials, which necessitates further human review.",
+      "input_tokens": 2018,
+      "output_tokens": 263,
+      "processing_time_seconds": 5.731
+    },
+    {
+      "case_id": "AUTH-2026-00008",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00008",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "CT-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00008",
+        "member_id": "MEM-00116",
+        "provider_id": "PROV-001",
+        "service": "Abdominal CT",
+        "procedure_code": "74150",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-003",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for an Abdominal CT on 2026-11-28 requires human review due to inactive member coverage on the service date. All required documentation was submitted, but eligibility could not be confirmed.",
+      "input_tokens": 2035,
+      "output_tokens": 260,
+      "processing_time_seconds": 5.172
+    },
+    {
+      "case_id": "AUTH-2026-00064",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00064",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00064",
+        "member_id": "MEM-00667",
+        "provider_id": "PROV-014",
+        "service": "Sinus CT",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-005",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for Sinus CT on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (72148) and the expected code (70486).",
+      "input_tokens": 2035,
+      "output_tokens": 260,
+      "processing_time_seconds": 5.364
+    },
+    {
+      "case_id": "AUTH-2026-00160",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00160",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "clinical_notes"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00160",
+        "member_id": "MEM-00943",
+        "provider_id": "PROV-002",
+        "service": "Pelvic CT",
+        "procedure_code": "72192",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [
+          "clinical_notes"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT on 2026-11-28 requires human review due to inactive member coverage on the service date and missing clinical notes documentation.",
+      "input_tokens": 2072,
+      "output_tokens": 234,
+      "processing_time_seconds": 4.197
+    },
+    {
+      "case_id": "AUTH-2026-00086",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00086",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00086",
+        "member_id": "MEM-00233",
+        "provider_id": "PROV-029",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Brain MRI (procedure code 70551) for member MEM-00233 has been reviewed for completeness and eligibility. The member has active coverage on the service date, and all required documentation has been submitted. No discrepancies or missing documents were identified. However, medical necessity and coverage determination require human review.",
+      "input_tokens": 1970,
+      "output_tokens": 285,
+      "processing_time_seconds": 6.137
+    },
+    {
+      "case_id": "AUTH-2026-00017",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00017",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "imaging_justification"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00017",
+        "member_id": "MEM-00391",
+        "provider_id": "PROV-019",
+        "service": "Pelvic CT",
+        "procedure_code": "72192",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [
+          "imaging_justification"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT (procedure code 72192) for member MEM-00391 has active coverage verified for the service date. However, the required imaging justification document is missing from the submitted materials, which is necessary for a complete review.",
+      "input_tokens": 2016,
+      "output_tokens": 272,
+      "processing_time_seconds": 5.528
+    },
+    {
+      "case_id": "AUTH-2026-00058",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00058",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-004",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00058",
+        "member_id": "MEM-00818",
+        "provider_id": "PROV-016",
+        "service": "Cervical Spine MRI",
+        "procedure_code": "72141",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-004",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Cervical Spine MRI on 2026-11-28 requires human review due to inactive member coverage on the service date. All required documentation was submitted, but eligibility could not be confirmed.",
+      "input_tokens": 2046,
+      "output_tokens": 260,
+      "processing_time_seconds": 4.884
+    },
+    {
+      "case_id": "AUTH-2026-00089",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00089",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-003",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00089",
+        "member_id": "MEM-00060",
+        "provider_id": "PROV-030",
+        "service": "Abdominal CT",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-003",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for an Abdominal CT with procedure code 73721 requires human review due to a procedure code mismatch. The member has active coverage for the service date, and all required documentation has been submitted.",
+      "input_tokens": 2037,
+      "output_tokens": 253,
+      "processing_time_seconds": 4.526
+    },
+    {
+      "case_id": "AUTH-2026-00145",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00145",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00145",
+        "member_id": "MEM-00748",
+        "provider_id": "PROV-027",
+        "service": "Pelvic CT",
+        "procedure_code": "72192",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT on 2026-11-28 requires human review due to inactive member coverage on the service date and missing required documentation. The member's insurance coverage was inactive as of the requested service date, and the provider order document was not submitted.",
+      "input_tokens": 2072,
+      "output_tokens": 275,
+      "processing_time_seconds": 5.218
+    },
+    {
+      "case_id": "AUTH-2026-00131",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00131",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "MRI-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00131",
+        "member_id": "MEM-00154",
+        "provider_id": "PROV-006",
+        "service": "Shoulder MRI",
+        "procedure_code": "73221",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-005",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Shoulder MRI (procedure code 73221) on 2026-11-28 for member MEM-00154 has complete submitted documentation and verified active coverage for the service date. No discrepancies or missing documents were identified in the review process.",
+      "input_tokens": 1972,
+      "output_tokens": 276,
+      "processing_time_seconds": 5.418
+    },
+    {
+      "case_id": "AUTH-2026-00162",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00162",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00162",
+        "member_id": "MEM-00354",
+        "provider_id": "PROV-007",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Brain MRI (procedure code 70551) on 2026-11-28 for member MEM-00354 has active coverage verified. However, the required prior treatment summary document is missing from the submitted materials, which necessitates further human review.",
+      "input_tokens": 2006,
+      "output_tokens": 246,
+      "processing_time_seconds": 4.809
+    },
+    {
+      "case_id": "AUTH-2026-00063",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00063",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00063",
+        "member_id": "MEM-00784",
+        "provider_id": "PROV-003",
+        "service": "Knee MRI",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-003",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Knee MRI on 2026-11-28 for member MEM-00784 requires human review due to inactive insurance coverage on the service date. All required documentation was submitted, but coverage status is not confirmed active.",
+      "input_tokens": 2024,
+      "output_tokens": 263,
+      "processing_time_seconds": 4.908
+    },
+    {
+      "case_id": "AUTH-2026-00184",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00184",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00184",
+        "member_id": "MEM-00107",
+        "provider_id": "PROV-018",
+        "service": "Brain MRI",
+        "procedure_code": "74150",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Brain MRI on 2026-11-28 for member MEM-00107 shows active coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (74150) and the expected code (70551) per policy MRI-002.",
+      "input_tokens": 2024,
+      "output_tokens": 275,
+      "processing_time_seconds": 5.216
+    },
+    {
+      "case_id": "AUTH-2026-00060",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00060",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "MRI-001",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00060",
+        "member_id": "MEM-00413",
+        "provider_id": "PROV-023",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-001",
+        "missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Lumbar Spine MRI on 2026-11-28 requires human review due to inactive member coverage on the service date and missing required documentation. The member's insurance coverage was inactive as of the requested service date, and the prior treatment summary document was not submitted as required.",
+      "input_tokens": 2082,
+      "output_tokens": 257,
+      "processing_time_seconds": 4.861
+    },
+    {
+      "case_id": "AUTH-2026-00026",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00026",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00026",
+        "member_id": "MEM-00153",
+        "provider_id": "PROV-024",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00153 has complete documentation and verified active coverage. The case is ready for human review as per policy requirements.",
+      "input_tokens": 1972,
+      "output_tokens": 260,
+      "processing_time_seconds": 4.859
+    },
+    {
+      "case_id": "AUTH-2026-00052",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00052",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-004",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "clinical_notes"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00052",
+        "member_id": "MEM-00870",
+        "provider_id": "PROV-005",
+        "service": "Cervical Spine MRI",
+        "procedure_code": "72141",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-004",
+        "missing_documents": [
+          "clinical_notes"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Cervical Spine MRI on 2026-11-28 for member MEM-00870 has active coverage verified. However, the clinical notes document required for review is missing, which prevents completion of the documentation review.",
+      "input_tokens": 2031,
+      "output_tokens": 264,
+      "processing_time_seconds": 5.423
+    },
+    {
+      "case_id": "AUTH-2026-00183",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00183",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00183",
+        "member_id": "MEM-00486",
+        "provider_id": "PROV-011",
+        "service": "Knee MRI",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-003",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Knee MRI on 2026-11-28 was submitted with all required documentation. However, the member's insurance coverage was inactive on the requested service date, preventing confirmation of active coverage.",
+      "input_tokens": 2022,
+      "output_tokens": 263,
+      "processing_time_seconds": 4.806
+    },
+    {
+      "case_id": "AUTH-2026-00194",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00194",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "MRI-003",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00194",
+        "member_id": "MEM-00333",
+        "provider_id": "PROV-005",
+        "service": "Knee MRI",
+        "procedure_code": "74150",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-003",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Knee MRI on 2026-11-28 has active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (74150) and the expected code (73721) per policy requirements.",
+      "input_tokens": 2024,
+      "output_tokens": 269,
+      "processing_time_seconds": 4.909
+    },
+    {
+      "case_id": "AUTH-2026-00155",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00155",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-002",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00155",
+        "member_id": "MEM-00307",
+        "provider_id": "PROV-004",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 4,
+      "valid_reference_count": 4,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-002",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Chest CT on 2026-11-28 requires human review due to inactive member coverage on the service date and missing required documentation.",
+      "input_tokens": 2063,
+      "output_tokens": 231,
+      "processing_time_seconds": 4.875
+    },
+    {
+      "case_id": "AUTH-2026-00061",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00061",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00061",
+        "member_id": "MEM-00540",
+        "provider_id": "PROV-024",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00540 has complete documentation and verified active coverage. No missing documents or discrepancies were identified. The case is ready for human review to assess medical necessity and coverage eligibility.",
+      "input_tokens": 1972,
+      "output_tokens": 271,
+      "processing_time_seconds": 5.553
+    },
+    {
+      "case_id": "AUTH-2026-00022",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00022",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "clinical_notes"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00022",
+        "member_id": "MEM-00370",
+        "provider_id": "PROV-004",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-001",
+        "missing_documents": [
+          "clinical_notes"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Lumbar Spine MRI on 2026-11-28 for member MEM-00370 has active coverage verified. However, the clinical notes document required by policy MRI-001 is missing from the submitted materials. This missing documentation requires human review before further processing.",
+      "input_tokens": 2029,
+      "output_tokens": 284,
+      "processing_time_seconds": 4.943
+    },
+    {
+      "case_id": "AUTH-2026-00018",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00018",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-002",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00018",
+        "member_id": "MEM-00611",
+        "provider_id": "PROV-023",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-002",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Brain MRI on 2026-11-28 was submitted with all required documentation. However, the member's insurance coverage was inactive on the service date, preventing confirmation of active eligibility.",
+      "input_tokens": 2022,
+      "output_tokens": 274,
+      "processing_time_seconds": 5.799
+    },
+    {
+      "case_id": "AUTH-2026-00129",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00129",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-004",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00129",
+        "member_id": "MEM-00819",
+        "provider_id": "PROV-008",
+        "service": "Pelvic CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-004",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Pelvic CT on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (70450) and the expected code (72192) per policy guidelines.",
+      "input_tokens": 2037,
+      "output_tokens": 283,
+      "processing_time_seconds": 7.982
+    },
+    {
+      "case_id": "AUTH-2026-00115",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00115",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "MRI-005",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00115",
+        "member_id": "MEM-00317",
+        "provider_id": "PROV-002",
+        "service": "Shoulder MRI",
+        "procedure_code": "73221",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 4,
+      "valid_reference_count": 4,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-005",
+        "missing_documents": [
+          "prior_treatment_summary"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The review identified a high-severity eligibility issue due to inactive member coverage on the requested service date and a medium-severity missing documentation issue for the prior treatment summary. The submitted documents include provider order, clinical notes, and diagnosis documentation, but the prior treatment summary is absent. These findings require human review to address coverage verification and documentation completeness.",
+      "input_tokens": 2062,
+      "output_tokens": 266,
+      "processing_time_seconds": 5.414
+    },
+    {
+      "case_id": "AUTH-2026-00196",
+      "scenario": "DOCUMENTATION_COMPLETE",
+      "expected": {
+        "case_id": "AUTH-2026-00196",
+        "scenario": "DOCUMENTATION_COMPLETE",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00196",
+        "member_id": "MEM-00815",
+        "provider_id": "PROV-008",
+        "service": "Head CT",
+        "procedure_code": "70450",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 6,
+      "valid_reference_count": 6,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "READY_FOR_HUMAN_REVIEW"
+      },
+      "executive_summary": "The authorization request for a Head CT (procedure code 70450) on 2026-11-28 for member MEM-00815 has complete documentation and verified active coverage. No missing documents or discrepancies were identified. The case is ready for human review to assess medical necessity and coverage eligibility.",
+      "input_tokens": 1972,
+      "output_tokens": 283,
+      "processing_time_seconds": 5.374
+    },
+    {
+      "case_id": "AUTH-2026-00047",
+      "scenario": "MISSING_DOCUMENTATION",
+      "expected": {
+        "case_id": "AUTH-2026-00047",
+        "scenario": "MISSING_DOCUMENTATION",
+        "expected_policy_id": "MRI-005",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [
+          "provider_order"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00047",
+        "member_id": "MEM-00392",
+        "provider_id": "PROV-018",
+        "service": "Shoulder MRI",
+        "procedure_code": "73221",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 4,
+      "valid_reference_count": 4,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "MRI-005",
+        "missing_documents": [
+          "provider_order"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Shoulder MRI (procedure code 73221) on 2026-11-28 for member MEM-00392 has active coverage verified. However, the required provider order document is missing from the submitted materials, which is necessary for a complete review.",
+      "input_tokens": 2007,
+      "output_tokens": 276,
+      "processing_time_seconds": 4.359
+    },
+    {
+      "case_id": "AUTH-2026-00038",
+      "scenario": "INACTIVE_COVERAGE",
+      "expected": {
+        "case_id": "AUTH-2026-00038",
+        "scenario": "INACTIVE_COVERAGE",
+        "expected_policy_id": "MRI-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00038",
+        "member_id": "MEM-00318",
+        "provider_id": "PROV-030",
+        "service": "Knee MRI",
+        "procedure_code": "73721",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "prior_treatment_summary"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 5,
+      "valid_reference_count": 5,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "MRI-003",
+        "missing_documents": [],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Knee MRI on 2026-11-28 requires human review due to inactive member coverage on the service date. All required documentation was submitted, but eligibility could not be confirmed.",
+      "input_tokens": 2024,
+      "output_tokens": 275,
+      "processing_time_seconds": 6.014
+    },
+    {
+      "case_id": "AUTH-2026-00104",
+      "scenario": "PROCEDURE_MISMATCH",
+      "expected": {
+        "case_id": "AUTH-2026-00104",
+        "scenario": "PROCEDURE_MISMATCH",
+        "expected_policy_id": "CT-001",
+        "expected_eligibility": "ACTIVE",
+        "expected_missing_documents": [],
+        "expected_procedure_mismatch": true,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00104",
+        "member_id": "MEM-00701",
+        "provider_id": "PROV-001",
+        "service": "Head CT",
+        "procedure_code": "72141",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "diagnosis_documentation",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 3,
+      "valid_reference_count": 3,
+      "predicted": {
+        "eligibility": "ACTIVE",
+        "policy_id": "CT-001",
+        "missing_documents": [],
+        "procedure_mismatch": true,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for a Head CT on 2026-11-28 shows active member coverage and complete documentation. However, there is a high-severity procedure code mismatch between the submitted code (72141) and the expected code (70450) per policy guidelines.",
+      "input_tokens": 2024,
+      "output_tokens": 257,
+      "processing_time_seconds": 4.607
+    },
+    {
+      "case_id": "AUTH-2026-00170",
+      "scenario": "MULTIPLE_ISSUES",
+      "expected": {
+        "case_id": "AUTH-2026-00170",
+        "scenario": "MULTIPLE_ISSUES",
+        "expected_policy_id": "CT-003",
+        "expected_eligibility": "INACTIVE",
+        "expected_missing_documents": [
+          "diagnosis_documentation"
+        ],
+        "expected_procedure_mismatch": false,
+        "expected_review_status": "REQUIRES_ATTENTION"
+      },
+      "extracted_authorization": {
+        "case_id": "AUTH-2026-00170",
+        "member_id": "MEM-00875",
+        "provider_id": "PROV-008",
+        "service": "Abdominal CT",
+        "procedure_code": "74150",
+        "service_date": "2026-11-28",
+        "submitted_documents": [
+          "provider_order",
+          "clinical_notes",
+          "imaging_justification"
+        ]
+      },
+      "field_checks": {
+        "case_id": true,
+        "member_id": true,
+        "provider_id": true,
+        "service": true,
+        "procedure_code": true,
+        "service_date": true,
+        "submitted_documents": true
+      },
+      "checks": {
+        "structured_output_valid": true,
+        "extraction_exact_match": true,
+        "eligibility_correct": true,
+        "policy_correct": true,
+        "missing_documents_correct": true,
+        "procedure_mismatch_correct": true,
+        "review_status_correct": true,
+        "synthesis_status_consistent": true,
+        "llm_synthesis_success": true,
+        "evidence_references_valid": true,
+        "human_review_required": true
+      },
+      "all_checks_passed": true,
+      "generation_method": "LLM",
+      "evidence_reference_count": 4,
+      "valid_reference_count": 4,
+      "predicted": {
+        "eligibility": "INACTIVE",
+        "policy_id": "CT-003",
+        "missing_documents": [
+          "diagnosis_documentation"
+        ],
+        "procedure_mismatch": false,
+        "review_status": "REQUIRES_ATTENTION"
+      },
+      "executive_summary": "The authorization request for an Abdominal CT on 2026-11-28 requires human review due to inactive member coverage on the service date and missing required documentation. The member's insurance coverage ended prior to the requested service date, and the diagnosis documentation was not submitted as required.",
+      "input_tokens": 2073,
+      "output_tokens": 260,
+      "processing_time_seconds": 4.369
+    }
+  ]
+}

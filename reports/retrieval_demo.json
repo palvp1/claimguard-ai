@@ -1,0 +1,107 @@
+[
+  {
+    "query": "Lumbar spine MRI documentation requirements",
+    "evidence": [
+      {
+        "rank": 1,
+        "policy_id": "MRI-001",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+        "source": "MRI-001.txt",
+        "distance": 0.5027,
+        "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+      },
+      {
+        "rank": 2,
+        "policy_id": "MRI-001",
+        "service": "Lumbar Spine MRI",
+        "procedure_code": "72148",
+        "section": "SECTION 4: REVIEW WORKFLOW",
+        "source": "MRI-001.txt",
+        "distance": 0.5843,
+        "content": "Policy ID: MRI-001\nService: Lumbar Spine MRI\nProcedure Code: 72148\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+      },
+      {
+        "rank": 3,
+        "policy_id": "MRI-004",
+        "service": "Cervical Spine MRI",
+        "procedure_code": "72141",
+        "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+        "source": "MRI-004.txt",
+        "distance": 0.6471,
+        "content": "Policy ID: MRI-004\nService: Cervical Spine MRI\nProcedure Code: 72141\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Prior Treatment Summary"
+      }
+    ]
+  },
+  {
+    "query": "Brain MRI prior authorization policy",
+    "evidence": [
+      {
+        "rank": 1,
+        "policy_id": "MRI-002",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "section": "SECTION 1: PURPOSE",
+        "source": "MRI-002.txt",
+        "distance": 0.5101,
+        "content": "Policy ID: MRI-002\nService: Brain MRI\nProcedure Code: 70551\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Brain MRI."
+      },
+      {
+        "rank": 2,
+        "policy_id": "MRI-002",
+        "service": "Brain MRI",
+        "procedure_code": "70551",
+        "section": "SECTION 5: HUMAN OVERSIGHT",
+        "source": "MRI-002.txt",
+        "distance": 0.6616,
+        "content": "Policy ID: MRI-002\nService: Brain MRI\nProcedure Code: 70551\nVersion: 1.0\n\nSECTION 5: HUMAN OVERSIGHT\n\nThe AI system must not independently\napprove or deny medical services.\n\nDISCLAIMER\n\nThis is a fictional educational policy.\nIt is not a real insurance coverage policy\nor clinical guideline."
+      },
+      {
+        "rank": 3,
+        "policy_id": "MRI-004",
+        "service": "Cervical Spine MRI",
+        "procedure_code": "72141",
+        "section": "SECTION 1: PURPOSE",
+        "source": "MRI-004.txt",
+        "distance": 0.6718,
+        "content": "Policy ID: MRI-004\nService: Cervical Spine MRI\nProcedure Code: 72141\nVersion: 1.0\n\nSECTION 1: PURPOSE\n\nThis fictional policy demonstrates\nprior authorization documentation review\nfor Cervical Spine MRI."
+      }
+    ]
+  },
+  {
+    "query": "Chest CT required supporting documents",
+    "evidence": [
+      {
+        "rank": 1,
+        "policy_id": "CT-002",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+        "source": "CT-002.txt",
+        "distance": 0.6306,
+        "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+      },
+      {
+        "rank": 2,
+        "policy_id": "CT-002",
+        "service": "Chest CT",
+        "procedure_code": "71250",
+        "section": "SECTION 4: REVIEW WORKFLOW",
+        "source": "CT-002.txt",
+        "distance": 0.7331,
+        "content": "Policy ID: CT-002\nService: Chest CT\nProcedure Code: 71250\nVersion: 1.0\n\nSECTION 4: REVIEW WORKFLOW\n\nMissing documentation must be identified\nand communicated to a human reviewer.\n\nA procedure code mismatch must be flagged\nfor manual investigation.\n\nDocumentation completeness does not\nestablish medical necessity or guarantee\ninsurance coverage."
+      },
+      {
+        "rank": 3,
+        "policy_id": "CT-003",
+        "service": "Abdominal CT",
+        "procedure_code": "74150",
+        "section": "SECTION 3: DOCUMENTATION REQUIREMENTS",
+        "source": "CT-003.txt",
+        "distance": 0.774,
+        "content": "Policy ID: CT-003\nService: Abdominal CT\nProcedure Code: 74150\nVersion: 1.0\n\nSECTION 3: DOCUMENTATION REQUIREMENTS\n\nThe following documents are required\nfor this synthetic workflow:\n\n3.1 Provider Order\n3.2 Clinical Notes\n3.3 Diagnosis Documentation\n3.4 Imaging Justification"
+      }
+    ]
+  }
+]

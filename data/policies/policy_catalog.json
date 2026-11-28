@@ -1,0 +1,142 @@
+[
+  {
+    "policy_id": "MRI-001",
+    "service": "Lumbar Spine MRI",
+    "procedure_code": "72148",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "MRI-002",
+    "service": "Brain MRI",
+    "procedure_code": "70551",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "MRI-003",
+    "service": "Knee MRI",
+    "procedure_code": "73721",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "MRI-004",
+    "service": "Cervical Spine MRI",
+    "procedure_code": "72141",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "MRI-005",
+    "service": "Shoulder MRI",
+    "procedure_code": "73221",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "prior_treatment_summary"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "CT-001",
+    "service": "Head CT",
+    "procedure_code": "70450",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "CT-002",
+    "service": "Chest CT",
+    "procedure_code": "71250",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "CT-003",
+    "service": "Abdominal CT",
+    "procedure_code": "74150",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "CT-004",
+    "service": "Pelvic CT",
+    "procedure_code": "72192",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "synthetic": true
+  },
+  {
+    "policy_id": "CT-005",
+    "service": "Sinus CT",
+    "procedure_code": "70486",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "required_documents": [
+      "provider_order",
+      "clinical_notes",
+      "diagnosis_documentation",
+      "imaging_justification"
+    ],
+    "synthetic": true
+  }
+]
